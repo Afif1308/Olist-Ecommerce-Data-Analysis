@@ -1,0 +1,1001 @@
+order_id,order_purchase_timestamp,customer_city,customer_state,product_category_name,price,freight_value,total_order_value
+00010242fe8c5a6d1ba2dd792cb16214,"2017-09-13 08:59:02","campos dos goytacazes",RJ,cool_stuff,58.90,13.29,72.19
+00018f77f2f0320c557190d7a144bdd3,"2017-04-26 10:53:06","santa fe do sul",SP,pet_shop,239.90,19.93,259.83
+000229ec398224ef6ca0657da4fc703e,"2018-01-14 14:33:31","para de minas",MG,moveis_decoracao,199.00,17.87,216.87
+00024acbcdf0a6daa1e931b038114c75,"2018-08-08 10:00:35",atibaia,SP,perfumaria,12.99,12.79,25.78
+00042b26cf59d7ce69dfabb4e55b4fd9,"2017-02-04 13:57:51","varzea paulista",SP,ferramentas_jardim,199.90,18.14,218.04
+00048cc3ae777c65dbb7d2a0634bc1ea,"2017-05-15 21:42:34",uberaba,MG,utilidades_domesticas,21.90,12.69,34.59
+00054e8431b9d7675808bcb819fb4a32,"2017-12-10 11:53:48",guararapes,SP,telefonia,19.90,11.85,31.75
+000576fe39319847cbb9d288c5617fa6,"2018-07-04 12:08:27","praia grande",SP,ferramentas_jardim,810.00,70.75,880.75
+0005a1a1728c9d785b8e2b08b904576c,"2018-03-19 18:40:33",santos,SP,beleza_saude,145.95,11.65,157.60
+0005f50442cb953dcd1d21e1fb923495,"2018-07-02 13:59:39",jandira,SP,livros_tecnicos,53.99,11.40,65.39
+00061f2a7bc09da83e415a52dc8a4af1,"2018-03-24 22:16:10",piracicaba,SP,beleza_saude,59.99,8.88,68.87
+00063b381e2406b52ad429470734ebd5,"2018-07-27 17:21:27","monte alto",SP,fashion_bolsas_e_acessorios,45.00,12.98,57.98
+0006ec9db01a64e59a68b2c340bf65a7,"2018-07-24 17:04:17","rio de janeiro",RJ,cama_mesa_banho,74.00,23.32,97.32
+0008288aa423d2a3f00fcb17cd7d8719,"2018-02-13 22:10:21",jandira,SP,ferramentas_jardim,49.90,13.37,63.27
+0008288aa423d2a3f00fcb17cd7d8719,"2018-02-13 22:10:21",jandira,SP,ferramentas_jardim,49.90,13.37,63.27
+0009792311464db532ff765bf7b182ae,"2018-08-14 20:43:09",alfenas,MG,esporte_lazer,99.90,27.65,127.55
+0009c9a17f916a706d71784483a5d643,"2018-04-25 09:10:41",campinas,SP,consoles_games,639.00,11.34,650.34
+000aed2e25dbad2f9ddb70584c5a2ded,"2018-05-11 20:33:38","santa barbara d'oeste",SP,perfumaria,144.00,8.77,152.77
+000c3e6612759851cc3cbb4b83257986,"2017-08-12 10:08:57",jundiai,SP,esporte_lazer,99.00,13.71,112.71
+000e562887b1f2006d75e0be9558292e,"2018-02-22 11:54:42",cubatao,SP,cool_stuff,25.00,16.11,41.11
+000e63d38ae8c00bbcb5a30573b99628,"2018-03-23 19:48:26","sao paulo",SP,cama_mesa_banho,47.90,8.88,56.78
+000e906b789b55f64edcb1f84030f90d,"2017-11-21 18:54:23","santa cruz do rio pardo",SP,telefonia,21.99,11.85,33.84
+000f25f4d72195062c040b12dce9a18a,"2018-03-07 10:33:13","volta redonda",RJ,moveis_escritorio,119.99,44.40,164.39
+001021efaa8636c29475e7734483457d,"2018-02-27 09:27:14",ivaipora,PR,fashion_bolsas_e_acessorios,49.00,15.10,64.10
+0010b2e5201cc5f1ae7e9c6cc8f5bd00,"2017-09-11 17:39:33","rio de janeiro",RJ,cool_stuff,48.90,16.60,65.50
+00119ff934e539cf26f92b9ef0cdfed8,"2017-08-06 00:42:49","nova iguacu",RJ,esporte_lazer,219.90,16.98,236.88
+0011d82c4b53e22e84023405fb467e57,"2018-01-16 21:43:23","sao paulo",SP,malas_acessorios,289.00,26.33,315.33
+00125cb692d04887809806618a2a145f,"2017-03-23 12:21:17",anapolis,GO,moveis_decoracao,109.90,25.51,135.41
+00130c0eee84a3d909e75bc08c5c3ca1,"2018-06-11 21:17:00","sao bernardo do campo",SP,alimentos,27.90,7.94,35.84
+0013503b13da1eac686219390b7d641b,"2017-12-05 23:40:59",osasco,SP,moveis_decoracao,119.90,17.32,137.22
+00137e170939bba5a3134e2386413108,"2017-11-24 16:50:38","rio de janeiro",RJ,agro_industria_e_comercio,397.00,24.65,421.65
+001427c0ec99cf8af737bd88e92fd444,"2018-04-07 18:51:22",ituiutaba,MG,moveis_decoracao,59.90,23.35,83.25
+00143d0f86d6fbd9f9b38ab440ac16f5,"2017-10-16 15:29:43",goiania,GO,esporte_lazer,21.33,15.10,36.43
+00143d0f86d6fbd9f9b38ab440ac16f5,"2017-10-16 15:29:43",goiania,GO,esporte_lazer,21.33,15.10,36.43
+00143d0f86d6fbd9f9b38ab440ac16f5,"2017-10-16 15:29:43",goiania,GO,esporte_lazer,21.33,15.10,36.43
+0014ae671de39511f7575066200733b7,"2017-05-22 13:49:03",pinhais,PR,telefonia,16.50,14.10,30.60
+0015ebb40fb17286bea51d4607c4733c,"2018-01-14 09:01:36","pato bragado",PR,eletronicos,21.90,15.10,37.00
+00169e31ef4b29deaae414f9a5e95929,"2018-01-16 09:26:39","rio de janeiro",RJ,cama_mesa_banho,39.00,16.11,55.11
+0016dfedd97fc2950e388d2971d718c7,"2017-04-28 19:54:40",canavieiras,BA,ferramentas_jardim,49.75,20.80,70.55
+0017afd5076e074a48f1f1a4c7bac9c5,"2017-04-06 22:16:10","campo alegre",AL,informatica_acessorios,809.10,44.29,853.39
+001862358bf858722e1e2ae000cfed8b,"2018-02-06 19:11:57",cunha,SP,cool_stuff,99.99,13.72,113.71
+0019c29108428acffd089c36103c9440,"2018-03-06 06:40:28","monte siao",MG,moveis_decoracao,59.90,19.95,79.85
+001ab0a7578dd66cd4b0a71f5b6e1e41,"2017-12-27 00:38:47",salvador,BA,eletronicos,24.89,17.63,42.52
+001ab0a7578dd66cd4b0a71f5b6e1e41,"2017-12-27 00:38:47",salvador,BA,eletronicos,24.89,17.63,42.52
+001ab0a7578dd66cd4b0a71f5b6e1e41,"2017-12-27 00:38:47",salvador,BA,eletronicos,24.89,17.63,42.52
+001ac194d4a326a6fa99b581e9a3d963,"2018-07-04 11:39:11",cubatao,SP,construcao_ferramentas_construcao,54.00,8.54,62.54
+001b76dd48a5b1eee3e87778daa40df8,"2018-03-26 17:42:53","santa salete",SP,informatica_acessorios,81.99,13.01,95.00
+001c85b5f68d2be0cb0797afc9e8ce9a,"2017-11-24 19:19:18","sao paulo",SP,cama_mesa_banho,99.00,13.71,112.71
+001d8f0e34a38c37f7dba2a37d4eba8b,"2017-05-14 17:19:44","sao paulo",SP,beleza_saude,18.99,7.78,26.77
+001d8f0e34a38c37f7dba2a37d4eba8b,"2017-05-14 17:19:44","sao paulo",SP,beleza_saude,18.99,7.78,26.77
+001daeb0eddc45b999bad0801ad9d273,"2017-05-17 23:19:34",itapicuru,BA,pet_shop,38.33,16.79,55.12
+001dbc16dc51075e987543d23a0507c7,"2017-01-28 13:17:57","santos dumont",MG,cama_mesa_banho,69.90,18.00,87.90
+001e7ba991be1b19605ca0316e7130f9,"2017-03-18 11:47:37","campo grande",MS,informatica_acessorios,195.00,18.21,213.21
+001e7cf2ad6bef3ade12ebc56ceaf0f3,"2018-05-19 10:29:23",coromandel,MG,beleza_saude,35.90,15.20,51.10
+0020262c8a370bd5a174ea6a2a267321,"2017-11-28 09:32:49",guaratuba,PR,moveis_decoracao,79.50,21.05,100.55
+0020a222f55eb79a372d0efee3cca688,"2017-08-15 02:45:18","volta redonda",RJ,moveis_decoracao,29.99,15.10,45.09
+002175704e8b209f61b9ad5cfd92b60e,"2018-04-22 12:13:25",araraquara,SP,audio,109.90,13.21,123.11
+00229e4e43f7a7e0b9dd819ad43268d3,"2018-03-31 16:41:54","sao bernardo do campo",SP,esporte_lazer,74.90,16.49,91.39
+0025081dcf9330f9a5052ae82c6ce396,"2018-03-27 16:25:35","governador valadares",MG,livros_tecnicos,14.95,18.23,33.18
+00254baeb6c932b0a8aeead91fbd02b5,"2018-05-08 21:45:54",fortaleza,CE,bebes,149.90,43.11,193.01
+00259a44fcad3fc0474329e925d14fc3,"2017-12-27 17:52:11","belo horizonte",MG,informatica_acessorios,19.99,14.10,34.09
+0025c5d1a8ca53a240ec2634bb4492ea,"2018-07-08 09:17:59",amanari,CE,esporte_lazer,390.00,29.39,419.39
+002611a77fe03d076285fd4ca95db77c,"2018-02-27 17:46:23",brasilia,DF,informatica_acessorios,135.00,21.75,156.75
+002691433f09002ac9ca0c4e8dbb8ead,"2017-02-02 21:18:03","porto alegre",RS,telefonia,104.00,16.43,120.43
+0026a368634b6e6f34f33b1499773a30,"2017-10-27 21:10:26","sao paulo",SP,cool_stuff,149.00,15.80,164.80
+00275bce676303c3bfd7292aefdfa223,"2017-11-24 23:10:30","sao paulo",SP,telefonia,279.90,13.46,293.36
+00276d5c3491fbf55305e26891040df9,"2018-02-13 11:47:21",cambe,PR,moveis_decoracao,44.90,23.22,68.12
+002834535f7a609a5c68266f173fa59e,"2018-07-23 17:26:00",recife,PE,telefonia,37.99,19.18,57.17
+0028de0ca693a1bb26448916a81105cc,"2018-08-15 14:59:36",canoas,RS,construcao_ferramentas_iluminacao,29.99,15.31,45.30
+002955b0acc63d04f6724a31967e82bd,"2017-12-18 13:43:54",manhuacu,MG,perfumaria,120.00,15.59,135.59
+0029c5db35ef291ce99d1262012e7daa,"2018-08-25 00:09:40",guarulhos,SP,beleza_saude,492.75,21.62,514.37
+0029f17cf0e7640c5cb6825af681303f,"2018-05-02 11:59:06",umuarama,PR,brinquedos,94.90,18.54,113.44
+002af7fa9eb99d1456bceb6a13d6fc0b,"2018-02-18 18:46:28","sao bento do sul",SC,moveis_decoracao,88.34,21.11,109.45
+002b430ff89b3a24c31a1170acbbedea,"2017-06-20 21:55:21",ituiutaba,MG,cool_stuff,199.99,65.56,265.55
+002b4e6fa42cd4a22cc86abc18fe9c05,"2018-03-11 10:24:44","sao paulo",SP,papelaria,99.90,19.67,119.57
+002c9def9c9b951b1bec6d50753c9891,"2018-05-14 16:57:47","sao paulo",SP,utilidades_domesticas,78.00,8.90,86.90
+002c9def9c9b951b1bec6d50753c9891,"2018-05-14 16:57:47","sao paulo",SP,utilidades_domesticas,78.00,8.90,86.90
+002d040018d12a3853c059f7f23ab5b1,"2017-11-19 19:16:07",pinhais,PR,perfumaria,155.00,14.84,169.84
+002f16b7bc4530031b7d90f791b12d8a,"2018-07-02 16:51:47","sao paulo",SP,moveis_decoracao,249.90,34.23,284.13
+002f19a65a2ddd70a090297872e6d64e,"2018-03-21 13:05:30",camacari,BA,cama_mesa_banho,53.98,23.31,77.29
+002f98c0f7efd42638ed6100ca699b42,"2017-08-04 09:19:10","porto alegre",RS,consoles_games,8.99,32.57,41.56
+002f98c0f7efd42638ed6100ca699b42,"2017-08-04 09:19:10","porto alegre",RS,brinquedos,44.90,7.16,52.06
+0030d783f979fbc5981e75613b057344,"2017-11-24 20:03:02","rio de janeiro",RJ,utilidades_domesticas,60.60,17.67,78.27
+0030ff924c38549807645976adeef2c0,"2018-03-25 16:52:27","belo horizonte",MG,bebes,225.00,67.24,292.24
+00310b0c75bb13015ec4d82d341865a4,"2018-08-15 14:29:08","belo horizonte",MG,utilidades_domesticas,39.90,15.38,55.28
+00324b3eda39ba5ecce3945823e3594c,"2018-04-10 01:14:18",toledo,PR,industria_comercio_e_negocios,76.00,34.07,110.07
+0032d07457ae9c806c79368d7d9ce96b,"2018-03-10 18:53:06","rio de janeiro",RJ,utilidades_domesticas,159.00,27.19,186.19
+003324c70b19a16798817b2b3640e721,"2017-05-18 19:04:48",diamantina,MG,malas_acessorios,102.90,14.45,117.35
+003324c70b19a16798817b2b3640e721,"2017-05-18 19:04:48",diamantina,MG,malas_acessorios,102.90,14.45,117.35
+00335b686d693c7d72deeb12f8e89227,"2017-07-17 21:25:23","vila velha",ES,brinquedos,63.90,16.89,80.79
+00335f75ea6a4455b524a8dd177067f5,"2018-04-25 21:47:26","rio de janeiro",RJ,pet_shop,168.80,8.21,177.01
+00337fe25a3780b3424d9ad7c5a4b35e,"2017-09-25 17:39:29","sao paulo",SP,cama_mesa_banho,59.90,9.94,69.84
+00337fe25a3780b3424d9ad7c5a4b35e,"2017-09-25 17:39:29","sao paulo",SP,cama_mesa_banho,59.90,9.94,69.84
+003423b755b562962a6225a8de40d12e,"2018-07-08 11:28:17","medeiros neto",BA,ferramentas_jardim,232.75,28.58,261.33
+00345f338696283410b7977d2e3efc89,"2018-08-20 11:06:46",mogi-guacu,SP,beleza_saude,48.90,18.44,67.34
+0035246a40f520710769010f752e7507,"2017-08-17 00:57:23","sao paulo",SP,cama_mesa_banho,87.00,12.11,99.11
+0035c0b07126fe9c24a325216fb96064,"2017-11-24 01:08:37",campinas,SP,cool_stuff,131.90,18.54,150.44
+0035e6b7ade84b3f5b86bd49814793df,"2018-02-21 02:46:23","sao paulo",SP,moveis_decoracao,19.90,14.10,34.00
+0036757472ece3dde52fd4bfd929c90e,"2018-07-19 14:58:59",bauru,SP,moveis_escritorio,136.99,66.04,203.03
+0036887767dea4bd43b1a88cd0d9477a,"2017-10-13 00:04:49","belo horizonte",MG,brinquedos,399.99,23.64,423.63
+00378c6c981f234634c0b9d6128df6dd,"2018-02-02 19:39:46","sao paulo",SP,esporte_lazer,41.00,11.85,52.85
+003822434f91204da0a51fe4cf2aba18,"2018-06-13 14:10:54","rio de janeiro",RJ,perfumaria,69.00,18.58,87.58
+003822434f91204da0a51fe4cf2aba18,"2018-06-13 14:10:54","rio de janeiro",RJ,perfumaria,69.00,18.58,87.58
+0039500db36d50d7d0bfaf23723550f3,"2018-07-06 10:37:32",maceio,AL,esporte_lazer,169.90,33.33,203.23
+003a7f59d7e08a9c61d9e2881fe6459c,"2018-08-19 12:51:50",brasilia,DF,utilidades_domesticas,119.00,15.28,134.28
+003a94f778ef8cfd50247c8c1b582257,"2018-08-03 14:52:31","campo grande",MS,construcao_ferramentas_construcao,39.90,18.08,57.98
+003cc6161d7a2593f2525cce0c330d32,"2018-08-03 19:33:35","sao paulo",SP,utilidades_domesticas,85.00,12.90,97.90
+003d0634280ff3d1d3a54459349a6899,"2018-03-17 17:50:30",barueri,SP,informatica_acessorios,220.00,8.89,228.89
+003d804eef0e1b856881cd18e0cc0d4c,"2017-11-17 19:43:10",imperatriz,MA,relogios_presentes,277.00,35.74,312.74
+003d9fc84ad902adf2265248b5ffe1a4,"2018-08-19 19:43:01","sao paulo",SP,beleza_saude,66.99,27.75,94.74
+003edccf16bc5ec447f592913b3df2b4,"2018-07-07 09:02:51","vitoria do mearim",MA,telefonia,14.00,50.85,64.85
+003f201cdd39cdd59b6447cff2195456,"2018-02-21 16:59:24","rio de janeiro",RJ,informatica_acessorios,85.00,17.03,102.03
+003f201cdd39cdd59b6447cff2195456,"2018-02-21 16:59:24","rio de janeiro",RJ,informatica_acessorios,85.00,17.03,102.03
+003f9bcc09427647c4b9d361a523545b,"2018-02-06 13:06:45","ribeirao pires",SP,relogios_presentes,229.00,9.80,238.80
+00404fa7a687c8c44ca69d42695aae73,"2018-05-07 22:38:21","sao paulo",SP,relogios_presentes,99.90,0.00,99.90
+0040a56893444cb56cba7cfe2225e34e,"2018-01-22 23:50:35",salvador,BA,informatica_acessorios,84.90,34.39,119.29
+004157daafa0bc8672e01f00e4f0c04f,"2017-05-21 13:13:54",fortaleza,CE,moveis_decoracao,189.00,33.91,222.91
+00418a49a685c6bb60633291c3fab17a,"2017-10-03 20:43:03",osasco,SP,relogios_presentes,49.00,7.78,56.78
+004345d16a1ab2c21962992c721c8643,"2018-07-04 06:45:05","aguas lindas de goias",GO,utilidades_domesticas,37.90,15.37,53.27
+0044c6f6d22dd280534344177c81b989,"2018-05-18 16:59:09","sao paulo",SP,eletronicos,179.93,16.14,196.07
+0045e3085f083f0f38d24bb3f22e6593,"2017-08-10 16:13:36","sao jose dos campos",SP,beleza_saude,116.90,13.84,130.74
+0045f5225a96ef46630701167528fdcb,"2018-06-10 11:23:39","nova serrana",MG,automotivo,94.90,15.51,110.41
+0046176ff0dbc2a178b7885355dfbb71,"2018-05-29 19:22:17","nova lima",MG,consoles_games,121.99,15.73,137.72
+0046e1d57f4c07c8c92ab26be8c3dfc0,"2017-09-26 15:24:03","sao paulo",SP,NULL,7.79,7.78,15.57
+00471463a6106056c1a2a809f70de640,"2017-09-21 22:00:44",brasilia,DF,moveis_decoracao,179.99,85.97,265.96
+00482f2670787292280e0a8153d82467,"2017-02-13 16:18:07","juiz de fora",MG,NULL,7.60,10.96,18.56
+0049edf42837aa808e03552a62bd2158,"2017-12-30 12:33:26","rio de janeiro",RJ,ferramentas_jardim,49.90,17.60,67.50
+004b62108b876867938746ad3154167f,"2018-07-04 20:34:26","sao paulo",SP,beleza_saude,110.32,8.03,118.35
+004ba47bb589cdbc485e6025bd6d3c81,"2017-12-25 20:40:15","santa fe do sul",SP,telefonia,49.00,11.85,60.85
+004ca5ae248069d68e8594df8abf6ce0,"2018-06-06 18:30:20",belem,PA,perfumaria,159.90,61.18,221.08
+004d76fef3dd46eb4f70da049c8d1f93,"2017-12-20 06:42:39",matao,SP,papelaria,120.00,27.39,147.39
+004eab0fd8f28adaf8d488976f77febe,"2017-08-02 15:32:46","rio de janeiro",RJ,esporte_lazer,21.50,11.98,33.48
+004f5d8f238e8908e6864b874eda3391,"2018-02-27 12:16:30",corumba,MS,NULL,122.99,15.61,138.60
+004fb11815bc03b01b20a614eef69d14,"2017-11-25 13:56:55","bom jesus da lapa",BA,cool_stuff,72.99,19.75,92.74
+004fb5e6f90a178dc74ad2b016649249,"2017-06-11 09:46:11",ourinhos,SP,cool_stuff,129.99,13.93,143.92
+005059edee63c8c708ba61910793b31b,"2018-02-05 18:25:51","porto real",RJ,cama_mesa_banho,92.00,17.89,109.89
+005059edee63c8c708ba61910793b31b,"2018-02-05 18:25:51","porto real",RJ,cama_mesa_banho,92.00,17.89,109.89
+00526a9d4ebde463baee25f386963ddc,"2018-08-07 22:03:44","ferraz de vasconcelos",SP,alimentos,33.89,8.40,42.29
+00526a9d4ebde463baee25f386963ddc,"2018-08-07 22:03:44","ferraz de vasconcelos",SP,alimentos,33.89,8.40,42.29
+00526a9d4ebde463baee25f386963ddc,"2018-08-07 22:03:44","ferraz de vasconcelos",SP,alimentos,33.89,8.40,42.29
+00526a9d4ebde463baee25f386963ddc,"2018-08-07 22:03:44","ferraz de vasconcelos",SP,alimentos,33.89,8.40,42.29
+0055b77cca3186676c147f532dd2547b,"2018-02-19 21:47:44","rio de janeiro",RJ,informatica_acessorios,149.00,40.37,189.37
+0057199db02d1a5ef41bacbf41f8f63b,"2018-01-18 17:05:30",sinop,MT,NULL,20.30,16.79,37.09
+00571ded73b3c061925584feab0db425,"2017-05-18 20:59:24","belo horizonte",MG,perfumaria,179.90,15.01,194.91
+00571ded73b3c061925584feab0db425,"2017-05-18 20:59:24","belo horizonte",MG,perfumaria,179.90,15.01,194.91
+00584d79015452d19fd3d044ba3abdc0,"2017-07-23 19:11:15","sao paulo",SP,telefonia,109.90,12.27,122.17
+00588f5f20fee630b83d4709e0a42715,"2017-08-18 16:02:24","ipixuna do para",PA,telefonia,89.00,25.90,114.90
+005997dca4c1fc45066d0a03d54a6469,"2018-04-10 18:01:04","praia grande",SP,beleza_saude,120.00,13.75,133.75
+005a1dded353107dbabf8ffc83a20365,"2018-02-09 18:00:00","sete lagoas",MG,relogios_presentes,75.00,14.28,89.28
+005b49de51a4e006055e8487a50ad8e4,"2017-04-09 13:35:38",bage,RS,informatica_acessorios,46.86,14.52,61.38
+005cad6157eadc7f1f09917607f1704a,"2017-04-15 16:35:52","sao bernardo do campo",SP,esporte_lazer,96.00,14.84,110.84
+005d9a5423d47281ac463a968b3936fb,"2017-10-18 12:14:29","sao jose do rio pardo",SP,brinquedos,49.99,18.12,68.11
+005d9a5423d47281ac463a968b3936fb,"2017-10-18 12:14:29","sao jose do rio pardo",SP,bebes,24.99,13.58,38.57
+005d9a5423d47281ac463a968b3936fb,"2017-10-18 12:14:29","sao jose do rio pardo",SP,bebes,24.99,13.58,38.57
+005e5166e99d1e4d0c4f808b0540ba94,"2018-02-21 11:37:24",itajai,SC,informatica_acessorios,120.10,16.60,136.70
+005f25968fc854ea16fb16f5bdbc87c7,"2018-03-04 14:40:35",carapicuiba,SP,esporte_lazer,69.90,16.25,86.15
+00602f25bffa1dcfb71e202fbf9824fb,"2017-11-01 17:45:52",belem,PA,relogios_presentes,39.90,54.02,93.92
+00611822267e76e0055c25c18506f06e,"2018-07-26 13:35:01",goiania,GO,brinquedos,159.90,20.31,180.21
+006127b8b9a1681a982313ed7129c3c0,"2018-03-08 16:01:59","sao paulo",SP,relogios_presentes,540.00,16.22,556.22
+0064d74f7de7917d54768d7722ad56ac,"2017-09-10 21:45:29",niteroi,RJ,cool_stuff,189.90,31.17,221.07
+006557c3221c1fcd02b0106343ab357b,"2018-02-23 14:36:15","sao paulo",SP,eletrodomesticos,14.90,8.27,23.17
+00664284de7a3470d22931ed78615ee4,"2017-09-24 13:12:59","sao paulo",SP,moveis_cozinha_area_de_servico_jantar_e_jardim,43.90,11.85,55.75
+0066a1fdaee16ad5022c5ef979d0b661,"2018-06-10 19:52:27",nilopolis,RJ,bebes,139.00,87.28,226.28
+0067c6030d65af0ff98790158ddb0020,"2018-04-27 21:36:27","sao paulo",SP,cama_mesa_banho,40.35,13.71,54.06
+0068468c453d28c8ef3fd089e50a5847,"2017-11-24 22:25:25","nova iguacu",RJ,eletronicos,469.00,20.85,489.85
+00685d31ae12e47470ba5c18ba74f22c,"2017-08-27 21:41:16",espumoso,RS,moveis_decoracao,59.00,16.17,75.17
+0068c109948b9a1dfb8530d1978acef3,"2018-01-22 19:46:58",cuiaba,MT,climatizacao,35.90,15.79,51.69
+0068c109948b9a1dfb8530d1978acef3,"2018-01-22 19:46:58",cuiaba,MT,climatizacao,35.90,15.79,51.69
+0068e836900867da359bd81db9227a33,"2017-09-29 11:24:09","porto alegre",RS,esporte_lazer,96.99,16.44,113.43
+0068fb0e223115e911d362627e8b8800,"2018-07-18 10:46:09","sao paulo",SP,informatica_acessorios,77.90,13.89,91.79
+006c42f310102c1910b3c5793ce5fc34,"2018-08-06 16:12:32",curitiba,PR,brinquedos,229.99,20.80,250.79
+006cb7cafc99b29548d4f412c7f9f493,"2018-02-17 14:22:34",brasilia,DF,NULL,56.00,14.14,70.14
+006cba07f62f921fe4f58365bde2b2eb,"2017-08-14 20:28:45",itapura,SP,brinquedos,69.99,11.99,81.98
+006dd93155bc2abd844cc5eed3a0fe7f,"2017-12-02 01:20:28","sao paulo",SP,fashion_bolsas_e_acessorios,49.90,7.78,57.68
+006df90050498994d670b40da4651d22,"2018-08-13 13:59:20","sao paulo",SP,esporte_lazer,14.00,7.39,21.39
+006e05e81c068ddc38e48ebe189b922e,"2017-12-27 21:50:43","santa luzia",MG,relogios_presentes,29.00,14.10,43.10
+006e43460a55bc60c0a437521e426529,"2017-05-11 00:24:35",guaruja,SP,ferramentas_jardim,99.00,43.06,142.06
+006e91ddb0674525f84ce0da0655c7ba,"2018-04-10 19:17:15","sao paulo",SP,casa_conforto,499.00,30.35,529.35
+006f7dfffe2d90809598e8f1972b829b,"2018-03-22 22:52:46",serrana,SP,beleza_saude,39.85,12.79,52.64
+0070092bb6004faafa287e5fc35971e9,"2017-07-25 11:42:58","sao paulo",SP,brinquedos,149.00,14.06,163.06
+0071ee2429bc1efdc43aa3e073a5290e,"2018-01-22 11:08:15","sao paulo",SP,utilidades_domesticas,179.98,12.46,192.44
+0072847849eafe70995fa51a714c81ac,"2018-05-14 13:44:52",iguape,SP,brinquedos,219.99,14.90,234.89
+00750f68bb64537034e93554c64b41b5,"2017-11-12 09:50:55",maua,SP,relogios_presentes,129.00,8.16,137.16
+00756576f4e494406945ac21cb82cfe0,"2018-01-30 18:08:21","sao jose do rio preto",SP,relogios_presentes,137.00,15.71,152.71
+00772b2af35643653f108fdac1155ee3,"2017-04-24 10:53:12",indaiatuba,SP,esporte_lazer,37.00,10.96,47.96
+00789ce015e7e5791c7914f32bb4fad4,"2017-06-28 23:31:33","rio de janeiro",RJ,beleza_saude,154.00,14.83,168.83
+0078a358a14592b887eb140ef515f5ab,"2017-11-06 15:42:42",anapolis,GO,moveis_decoracao,253.52,82.86,336.38
+0079bca8e89bd52fdb87408e4f3fb94d,"2018-05-03 18:55:20","sao paulo",SP,esporte_lazer,49.90,7.39,57.29
+007bbb40c95870c0f75a7855f2636c65,"2018-04-24 10:37:50","sao paulo",SP,cama_mesa_banho,148.90,13.95,162.85
+007beb35f98c075747e6fc4fd1c0cb73,"2017-09-23 08:32:53","rio de janeiro",RJ,cama_mesa_banho,64.90,18.69,83.59
+007c7cb12ef3567531307ca78d395758,"2018-02-20 11:31:56",itaberai,GO,eletronicos,179.00,16.00,195.00
+007ec946d4f798caf2b43c9d44c56421,"2017-11-24 13:05:15",gramado,RS,esporte_lazer,27.90,15.10,43.00
+007ff0b0f79be782f633fc3b18cbe337,"2018-02-03 17:46:53","belo horizonte",MG,moveis_decoracao,39.00,16.11,55.11
+0080eebb288dba1857ccf048dfe6bdfe,"2017-08-11 17:43:46",curitiba,PR,telefonia,7.00,14.10,21.10
+0081ab2c99dc85945c28926b77dc6960,"2018-02-14 22:19:37",cotia,SP,informatica_acessorios,269.00,10.70,279.70
+0081ce648af7d6a7bac2a93b6035d1e3,"2017-11-08 13:38:11","santa cruz do sul",RS,cama_mesa_banho,99.90,17.95,117.85
+0084209c576daad6ff4534902fcb4892,"2017-07-05 13:14:26","rio de janeiro",RJ,cama_mesa_banho,69.90,15.24,85.14
+0084e195fbd72ae51599af47f04afede,"2018-03-14 23:57:00","porto alegre",RS,informatica_acessorios,89.90,23.13,113.03
+00858d03144cc35cfd1dd043647e7c88,"2018-03-14 22:53:09",gravatai,RS,eletrodomesticos,165.00,19.03,184.03
+008720830a8a30e39e6f22f81818a141,"2017-08-13 16:44:57","sao paulo",SP,bebes,57.99,11.73,69.72
+0087889a1c836be17f58afd7f1729a4a,"2017-10-23 11:03:27",campinas,SP,perfumaria,259.00,10.63,269.63
+008819c6d5f6da6fa5cd9d50ca927cf4,"2018-08-04 21:40:35","sao paulo",SP,relogios_presentes,55.00,7.65,62.65
+00891ba5de66f55000ee358ceea9b345,"2017-05-14 17:19:43",brasilia,DF,esporte_lazer,133.00,16.69,149.69
+008990da719764fb392914d8ab53ad04,"2018-05-11 19:20:54",macae,RJ,informatica_acessorios,35.90,18.23,54.13
+008a1b3db2a8bf63418c2cf7c7f494b1,"2018-04-02 09:33:25",brumadinho,MG,beleza_saude,14.89,18.23,33.12
+008a40c2b8b21893e04945ce58854b55,"2018-04-29 20:26:41",bariri,SP,beleza_saude,99.00,13.00,112.00
+008c3a655c66f4d92370d0d422732f69,"2018-03-04 23:15:49",sorocaba,SP,informatica_acessorios,90.00,9.44,99.44
+008ce8764db2e397e153000e017475b6,"2018-05-18 20:42:47","sao paulo",SP,beleza_saude,43.49,27.39,70.88
+008cfe221ab054c89bc31720098cca51,"2018-08-08 07:52:21","sao paulo",SP,cama_mesa_banho,109.99,36.85,146.84
+008d9bf350ff02ed444b3452cf3f57e0,"2018-06-04 08:57:02","vila velha",ES,brinquedos,9.99,15.23,25.22
+008d9bf350ff02ed444b3452cf3f57e0,"2018-06-04 08:57:02","vila velha",ES,brinquedos,9.99,15.23,25.22
+008dc31c0ae7121f2791953ae5f532c3,"2018-01-06 11:22:56","sao luis",MA,automotivo,28.50,34.15,62.65
+008dd5e80ebf8f849aa0c5bf4e22ce7a,"2018-03-20 20:31:23",bauru,SP,cama_mesa_banho,199.00,8.74,207.74
+008eaf9004164883520d0bd32b107261,"2017-07-10 20:42:56","rio de janeiro",RJ,utilidades_domesticas,135.90,21.44,157.34
+008f831b7185cff7ab35a46c37d64cd2,"2018-06-30 11:39:38","foz do iguacu",PR,automotivo,249.00,37.09,286.09
+008fab5602c441d51f30b1464f5d4643,"2017-02-22 10:37:41","lagoa santa",MG,beleza_saude,49.99,15.56,65.55
+0091a677651feaf5a08d7bb147681e14,"2018-08-24 13:27:17",campinas,SP,relogios_presentes,38.00,7.53,45.53
+00921e4911895b93c7b4fc0d80c0815e,"2018-06-13 13:55:55","sao paulo",SP,utilidades_domesticas,85.00,11.62,96.62
+0093cbf16a6afb7f0ab7cc821b6f9e92,"2017-11-11 13:05:52",camboriu,SC,automotivo,117.30,25.66,142.96
+00946f674d880be1f188abc10ad7cf46,"2017-12-09 19:11:22",osasco,SP,pet_shop,99.90,18.57,118.47
+00946f674d880be1f188abc10ad7cf46,"2017-12-09 19:11:22",osasco,SP,pet_shop,99.90,14.35,114.25
+00949655cdd8d0465e433a5e6c9643e5,"2018-06-25 21:14:53","sao paulo",SP,construcao_ferramentas_construcao,18.00,7.87,25.87
+0094bd07f49fed90209ffa62d1ef26d6,"2018-05-01 02:04:16","praia grande",SP,perfumaria,11.53,7.39,18.92
+0094d4660e323945f84f5c29eb348aae,"2018-01-24 22:05:42",papanduva,SC,esporte_lazer,269.99,39.41,309.40
+0094dc9ea7e3cd54d95aea42685673ff,"2017-03-07 21:48:19","rio de janeiro",RJ,consoles_games,89.99,14.80,104.79
+0095790a64527ec83aeaaf99023c050e,"2017-11-15 13:36:30","sao luis",MA,relogios_presentes,19.90,42.76,62.66
+0096668e5b0b8e9657a6f7209a4e58b4,"2018-07-11 13:33:21","sao paulo",SP,automotivo,166.90,13.47,180.37
+009742b43f4530bc3db7f62332c50f4b,"2017-10-24 15:15:58","santo andre",SP,informatica_acessorios,133.74,12.44,146.18
+00975e709cd12c34d3bd44e4a7f7a876,"2017-08-21 12:54:37",indaiatuba,SP,cool_stuff,86.80,7.86,94.66
+0097aafe2a01dd54e39888976160c377,"2018-08-23 14:41:37",osasco,SP,informatica_acessorios,62.00,8.59,70.59
+0097f0545a302aafa32782f1734ff71c,"2018-03-05 18:15:11","sao paulo",SP,ferramentas_jardim,158.00,10.68,168.68
+0097f0545a302aafa32782f1734ff71c,"2018-03-05 18:15:11","sao paulo",SP,ferramentas_jardim,308.00,31.16,339.16
+009838529bb913846ab6670d22865381,"2018-06-14 09:08:47","juiz de fora",MG,cama_mesa_banho,129.00,47.40,176.40
+0098dbda25722a3f019fe252a0cd10b3,"2017-09-19 18:05:34","sao joao d'alianca",GO,cama_mesa_banho,143.54,21.49,165.03
+009905140e9f8cc35d5be897937381db,"2018-03-15 12:33:45",goiania,GO,cama_mesa_banho,39.99,18.23,58.22
+009905140e9f8cc35d5be897937381db,"2018-03-15 12:33:45",goiania,GO,cama_mesa_banho,39.99,18.23,58.22
+00995d799817ecc3bd2abd8fbe59c430,"2018-07-26 11:25:18","sao goncalo",RJ,beleza_saude,49.90,12.92,62.82
+00998f38df3012359ef195ca75ebb329,"2018-05-11 11:52:34","joao pessoa",PB,perfumaria,119.90,23.34,143.24
+009ac365164f8e06f59d18a08045f6c4,"2017-11-23 00:03:52",cataguases,MG,ferramentas_jardim,16.90,15.10,32.00
+009c278fa2ed6e7ec498200b60193ca8,"2018-01-11 12:58:45","porto uniao",SC,telefonia,29.99,15.10,45.09
+009e11afa25aa95ae78e60a793995c9b,"2017-10-19 23:56:16",manaus,AM,ferramentas_jardim,30.99,34.15,65.14
+009fa9bd0d92710e840793bfefa80867,"2017-06-14 09:44:30","major porto",MG,perfumaria,84.99,15.34,100.33
+00a0116ff15ff973ea16bee881208ae7,"2018-02-18 16:22:23","campo grande",MS,informatica_acessorios,149.00,45.12,194.12
+00a12754417a49a9dec20361849aa917,"2018-05-08 21:58:57","sao paulo",SP,utilidades_domesticas,48.90,8.82,57.72
+00a13ab02fbe82f78cd84f14e41564ed,"2017-12-09 19:22:59",maua,SP,esporte_lazer,159.49,8.86,168.35
+00a174dbf11967d260033fa6ab711493,"2017-11-27 10:29:23","barra mansa",RJ,moveis_decoracao,249.90,41.53,291.43
+00a1e977cf6e672402963940db55d919,"2018-07-25 16:25:31",brasilia,DF,eletronicos,24.89,7.75,32.64
+00a250dbdb3153cc6ecf4d3f07ef6a17,"2017-12-10 18:07:24","sao jose dos campos",SP,perfumaria,53.99,7.78,61.77
+00a379dfab816a83741012b71b264098,"2018-08-03 19:50:50","sao paulo",SP,papelaria,15.99,7.39,23.38
+00a3a334aec7455a6d3319981499a3da,"2017-10-25 11:00:28","francisco morato",SP,consoles_games,24.50,11.85,36.35
+00a3f1ef430d3984dece2f39d6cbf431,"2018-05-18 13:28:08",diadema,SP,utilidades_domesticas,179.00,22.99,201.99
+00a4d94df1c9757661679b2f4bd6d311,"2018-04-26 12:41:29",valinhos,SP,automotivo,37.90,21.43,59.33
+00a57dfbb049fbaae10763e2cf15f797,"2018-07-20 11:09:30","campo grande",MS,informatica_acessorios,89.90,22.56,112.46
+00a57dfbb049fbaae10763e2cf15f797,"2018-07-20 11:09:30","campo grande",MS,informatica_acessorios,89.90,22.56,112.46
+00a57dfbb049fbaae10763e2cf15f797,"2018-07-20 11:09:30","campo grande",MS,informatica_acessorios,89.90,22.56,112.46
+00a690becda145533fa5a54daa7b6ad5,"2018-04-08 21:55:50",cuiaba,MT,moveis_decoracao,88.34,29.08,117.42
+00a77f9cc25b05b2004752593d7b8888,"2017-06-22 19:53:24","rio de janeiro",RJ,casa_conforto,177.90,18.50,196.40
+00a843f5a80c7aea894c558acc29f513,"2017-09-01 13:09:44","porto alegre",RS,telefonia_fixa,32.99,14.10,47.09
+00a870c6c06346e85335524935c600c0,"2018-05-09 00:10:08","juiz de fora",MG,moveis_decoracao,69.90,0.00,69.90
+00a9536682ecb394a3794c1608200803,"2017-05-12 23:38:09","capao bonito",SP,cama_mesa_banho,109.90,12.27,122.17
+00a99c50fdff7e36262caba33821875a,"2018-08-17 16:25:04","teixeira de freitas",BA,informatica_acessorios,52.99,22.30,75.29
+00aa423621f35a9ca6c6240f275b0640,"2017-11-23 14:51:32",carandai,MG,esporte_lazer,110.90,14.51,125.41
+00ab1aba567dfebdc39caa4e7ca2f1b2,"2017-09-01 14:01:04",campinas,SP,perfumaria,35.90,12.48,48.38
+00ab210695a17fe10e6b23616ae5bc97,"2018-06-12 06:19:27",guaruja,SP,esporte_lazer,39.00,7.53,46.53
+00ab3a43bda739029ffce95d3b2fb56c,"2018-08-10 12:09:15","sao paulo",SP,beleza_saude,27.90,7.46,35.36
+00ab9fa91aafa3d881164b0da48999aa,"2018-05-25 09:47:21","nova lima",MG,portateis_casa_forno_e_cafe,579.00,65.34,644.34
+00ac05fe0fc047c54418098eb64e3aaa,"2018-02-18 14:19:55",araruama,RJ,moveis_decoracao,99.90,23.57,123.47
+00ac2a1ec784f71feeb7ba1e5959750d,"2018-04-06 11:26:54",maringa,PR,fraldas_higiene,37.00,19.32,56.32
+00ace652c8a5072670f30674e5f19844,"2018-01-19 00:35:45",betim,MG,moveis_escritorio,116.60,30.66,147.26
+00ad1a02d4d9decad15c7e8f8a9470cc,"2018-08-04 12:40:43",caucaia,CE,relogios_presentes,49.00,19.25,68.25
+00ae7a8b4936674ebb701d4a23719a79,"2018-05-09 14:14:06","santana de parnaiba",SP,automotivo,27.90,9.26,37.16
+00af3d9ddff7f256e83d79247dbe1a9f,"2018-02-21 12:11:48",garanhuns,PE,bebes,65.00,25.73,90.73
+00af53fdc2002f5b6a8f16db648e003b,"2017-06-20 15:00:00",itupeva,SP,esporte_lazer,39.90,11.85,51.75
+00b12f4674177ef40c4bdb034138c843,"2018-07-15 19:47:30",guaratingueta,SP,sinalizacao_e_seguranca,105.00,17.87,122.87
+00b1861aeb89afa498404c684148a619,"2018-08-08 08:18:03","rio de janeiro",RJ,automotivo,25.79,23.33,49.12
+00b1861aeb89afa498404c684148a619,"2018-08-08 08:18:03","rio de janeiro",RJ,automotivo,25.79,23.33,49.12
+00b2d2f2b5f7b98e6b1828764660134e,"2018-08-09 08:27:54","bom jesus dos perdoes",SP,relogios_presentes,146.01,13.68,159.69
+00b30bb163474583c14db1689259cf4d,"2018-01-31 13:57:27",valenca,BA,fashion_bolsas_e_acessorios,189.90,26.61,216.51
+00b402e8a76d3da83714c52d3977cc2d,"2018-01-01 18:03:43","porto seguro",BA,beleza_saude,139.65,26.26,165.91
+00b44ba3d7c4a5e9a9ebafef9150781d,"2018-08-28 21:10:46","santo andre",SP,fashion_bolsas_e_acessorios,59.90,7.68,67.58
+00b47ee856118583dbec7d1f9b18d847,"2018-03-26 19:58:48",brasilia,DF,eletronicos,13.65,15.23,28.88
+00b4846d477a7baf5d4e47970bc08c7e,"2018-01-22 16:17:31","campos dos goytacazes",RJ,cama_mesa_banho,31.90,16.11,48.01
+00b4a910f64f24dbcac04fe54088a443,"2017-01-18 17:55:34","rio de janeiro",RJ,ferramentas_jardim,33.99,16.60,50.59
+00b4c651133c06fb175123a492f1cac3,"2018-08-17 12:56:21",brasilia,DF,informatica_acessorios,158.90,14.59,173.49
+00b5e1c770b1868ec1b6b726be3aa9b9,"2018-01-03 19:13:33",itapui,SP,papelaria,47.40,11.85,59.25
+00b676b01c289cc661c6f7732492771a,"2017-08-02 15:30:42","sao paulo",SP,utilidades_domesticas,50.00,21.19,71.19
+00b6c055922e0ed2d88efdd252b2fb64,"2018-05-01 16:01:41",jundiai,SP,moveis_cozinha_area_de_servico_jantar_e_jardim,59.90,11.15,71.05
+00b6e66f005a657a6b13eedcacdf9342,"2018-08-11 10:47:05",macae,RJ,telefonia,199.00,39.66,238.66
+00b6e66f005a657a6b13eedcacdf9342,"2018-08-11 10:47:05",macae,RJ,telefonia,199.00,39.66,238.66
+00b7174ea52bb811ebe2663add51afc0,"2018-05-16 09:57:53",votuporanga,SP,automotivo,69.90,23.07,92.97
+00b8d354b36820e9d6131fd5173c5581,"2018-02-24 13:05:44",cambui,MG,beleza_saude,50.21,15.10,65.31
+00b9e0f8f588d0406a3de447eb606970,"2018-01-22 11:18:35","rio de janeiro",RJ,cama_mesa_banho,39.90,16.60,56.50
+00ba414462370af2d76195d12e0d5481,"2017-11-30 10:00:43","porto alegre",RS,telefonia,24.99,14.10,39.09
+00ba57ae98928df6ba6ec9d3d8d4b1b7,"2018-07-16 22:06:13","rio das ostras",RJ,relogios_presentes,130.00,19.01,149.01
+00bbc4179554524748f77763ddd62266,"2017-08-08 21:04:16","sao paulo",SP,beleza_saude,89.99,7.88,97.87
+00bc78808b22918a467b2fa4b8ef5d68,"2017-04-23 23:28:23","soledade de minas",MG,beleza_saude,69.00,15.69,84.69
+00bcee890eba57a9767c7b5ca12d3a1b,"2017-07-22 20:51:26",brasilia,DF,informatica_acessorios,165.50,15.80,181.30
+00bcee890eba57a9767c7b5ca12d3a1b,"2017-07-22 20:51:26",brasilia,DF,informatica_acessorios,175.91,52.69,228.60
+00bcee890eba57a9767c7b5ca12d3a1b,"2017-07-22 20:51:26",brasilia,DF,informatica_acessorios,165.50,15.80,181.30
+00bcee890eba57a9767c7b5ca12d3a1b,"2017-07-22 20:51:26",brasilia,DF,informatica_acessorios,165.50,15.80,181.30
+00bd2cb7e9076e1ccc9f766fc01a4cfd,"2018-04-18 10:00:14",ourinhos,SP,informatica_acessorios,98.81,13.81,112.62
+00bd50cdd31bd22e9081e6e2d5b3577b,"2018-01-14 22:31:54",campinas,SP,relogios_presentes,78.00,7.80,85.80
+00bd8cf08fa3998ea6ad6d16c2165822,"2017-12-01 10:47:44",tocantins,MG,esporte_lazer,21.80,12.48,34.28
+00bdcdda88e6b02977fc6ce3d412c600,"2018-06-12 09:51:55","rio de janeiro",RJ,relogios_presentes,118.90,18.93,137.83
+00bdebefeb760588a3425fad9dfed3d9,"2018-03-08 15:59:34",barueri,SP,esporte_lazer,119.80,20.18,139.98
+00beb247698c6aae94e3f859d279e2cd,"2018-05-24 22:21:17","sao paulo",SP,construcao_ferramentas_iluminacao,45.00,7.39,52.39
+00bf1320ffb5fe47a845feca16c0e0b4,"2017-09-26 12:58:43","casimiro de abreu",RJ,beleza_saude,449.00,20.39,469.39
+00c00d5b36157595e21108ba1da2828f,"2017-09-11 19:35:48",sorocaba,SP,moveis_decoracao,139.85,16.61,156.46
+00c00d5b36157595e21108ba1da2828f,"2017-09-11 19:35:48",sorocaba,SP,moveis_decoracao,139.85,16.61,156.46
+00c2335723b9b74668062e946dc66621,"2017-12-31 01:31:16","sao paulo",SP,eletronicos,18.90,12.48,31.38
+00c405bd71187154a7846862f585a9d4,"2017-10-23 14:59:46","feira de santana",BA,beleza_saude,29.90,16.79,46.69
+00c42b1633c1b2fa4e937bf312466561,"2018-01-13 13:52:54",imbituba,SC,moveis_decoracao,39.90,15.10,55.00
+00c47cfa491ef55779ec7557673087fc,"2018-07-23 11:36:26",louveira,SP,perfumaria,59.00,13.07,72.07
+00c47fefb9a49baec12ab3654d7f548e,"2017-12-06 00:08:49",macapa,AP,automotivo,199.00,67.69,266.69
+00c4f17dcb94448f27a2cbaa83f10a4b,"2018-06-08 19:18:56","santo andre",SP,beleza_saude,32.00,7.39,39.39
+00c62d05602c1ca8164b98746d127fa8,"2018-06-03 11:10:53",goiania,GO,industria_comercio_e_negocios,110.00,18.35,128.35
+00c763284c0056eed753352f5559ff0a,"2018-05-31 23:51:24","sao bernardo do campo",SP,cama_mesa_banho,79.90,14.65,94.55
+00c81b6675ef9ecaaff5fc1d6720b96c,"2017-10-24 17:54:41",brasilia,DF,perfumaria,24.99,14.10,39.09
+00c826c901ab01b6f598a8f0c9b56b82,"2018-04-20 10:24:13","sao paulo",SP,papelaria,79.00,13.91,92.91
+00c842d0ae6462afc1d38fc055b02c75,"2017-11-08 17:36:48","rio de janeiro",RJ,ferramentas_jardim,59.90,17.67,77.57
+00c8be06a8029e300dabd52c7d4c6ad2,"2018-02-11 00:36:56",uruguaiana,RS,eletronicos,19.90,15.10,35.00
+00c8bfbb0a1224dcdb0180a544247159,"2018-05-06 21:33:24",cafelandia,SP,utilidades_domesticas,158.00,15.20,173.20
+00c9474e0334f7a4ffc8c3a8bd21a51e,"2018-05-04 19:19:10",cosmopolis,SP,cama_mesa_banho,1050.61,25.13,1075.74
+00c95282163553a982f38481f9488481,"2017-08-09 18:27:49","barra mansa",RJ,esporte_lazer,106.90,18.00,124.90
+00c9d0257381c7e9ec13b4505f25b2cf,"2018-04-18 08:57:18","sao paulo",SP,automotivo,362.45,25.12,387.57
+00c9d9e61ed13f5bf2f0344da1aa4775,"2017-02-24 13:13:49",maua,SP,moveis_decoracao,44.55,11.74,56.29
+00c9f7d4b0e87781465e562dc109f6aa,"2017-05-21 19:21:32","rio verde",GO,automotivo,14.99,15.10,30.09
+00c9f7d4b0e87781465e562dc109f6aa,"2017-05-21 19:21:32","rio verde",GO,automotivo,14.99,15.10,30.09
+00c9f7d4b0e87781465e562dc109f6aa,"2017-05-21 19:21:32","rio verde",GO,automotivo,14.99,15.10,30.09
+00c9f7d4b0e87781465e562dc109f6aa,"2017-05-21 19:21:32","rio verde",GO,automotivo,14.99,15.10,30.09
+00cb18db3d9c03f8386e7fc70cad2504,"2017-07-12 00:06:51","sao paulo",SP,climatizacao,125.90,18.13,144.03
+00cb9736c0b43d6c1e2fbb2b88e69f6a,"2018-01-29 10:23:47",camaragibe,PE,automotivo,99.90,26.84,126.74
+00ce92d57f4f9a112bdb8a2a283e5f97,"2018-01-30 16:20:19","rio de janeiro",RJ,informatica_acessorios,149.00,40.37,189.37
+00ceda91cb2ded8570ca73e70571740a,"2018-02-06 10:46:53",curitiba,PR,moveis_decoracao,19.90,14.10,34.00
+00cee8a4dbb042385cbbd84699e78b2e,"2018-07-20 04:13:54",campinas,SP,instrumentos_musicais,59.90,9.17,69.07
+00cf2b04c59f0ecaf822bf3f334d5c3b,"2018-03-28 09:20:37","sao paulo",SP,relogios_presentes,320.00,14.68,334.68
+00cf47526e0f7920b381b2baf4ecf1c7,"2017-02-09 13:21:46",aracatuba,SP,informatica_acessorios,59.90,14.59,74.49
+00cfabbe2a93b70beeec4894f86712a8,"2017-06-10 07:56:30",palhoca,SC,moveis_decoracao,29.99,15.11,45.10
+00d03eb3425f41a599ae2f788e23c07f,"2017-02-17 17:46:42",salvador,BA,telefonia,69.00,21.17,90.17
+00d0ff2017f9ea13dd7eec7470ca473a,"2018-06-18 11:12:41",pederneiras,SP,beleza_saude,56.00,18.69,74.69
+00d1289d5125017a90e528b5a7cee91f,"2018-03-15 11:11:52","nova friburgo",RJ,beleza_saude,160.00,19.00,179.00
+00d15ff0236872686e4899ed1ce680ad,"2018-08-07 16:33:59","balneario camboriu",SC,esporte_lazer,57.95,22.34,80.29
+00d1e381c0995f0bdb95909fe7434d0b,"2018-03-24 16:14:47","sao paulo",SP,cama_mesa_banho,64.90,20.18,85.08
+00d1e381c0995f0bdb95909fe7434d0b,"2018-03-24 16:14:47","sao paulo",SP,cama_mesa_banho,64.90,20.18,85.08
+00d2559e61b9a0744a0552c35c5ecccb,"2018-06-11 12:24:48","belo horizonte",MG,eletroportateis,849.00,23.52,872.52
+00d29386638bbfd1331a2cd7ab91b5b5,"2017-09-26 17:47:16",assis,SP,telefonia,20.99,11.85,32.84
+00d4439957b7fd3f8da4a33a965817fb,"2017-04-19 07:47:04","balsa nova",PR,pet_shop,19.45,14.52,33.97
+00d50baf1bc56a3c59de1810a6b84b0d,"2017-05-23 21:55:24","belo horizonte",MG,construcao_ferramentas_jardim,59.90,34.22,94.12
+00d50baf1bc56a3c59de1810a6b84b0d,"2017-05-23 21:55:24","belo horizonte",MG,construcao_ferramentas_jardim,59.90,34.22,94.12
+00d5fac7792747fba4b528f23930bebd,"2018-03-06 11:33:17","sao paulo",SP,esporte_lazer,64.90,15.33,80.23
+00d831d5c3ea03b7cd6f883ad799c7e4,"2018-03-12 11:56:58","sao paulo",SP,beleza_saude,128.90,9.26,138.16
+00d85bfe0e28c91b69d0fe1f29255a31,"2018-05-09 10:52:37",barueri,SP,moveis_decoracao,189.90,13.77,203.67
+00d88c00221ce96a1cfcaca9f2fceb3b,"2018-03-06 23:02:01","volta redonda",RJ,moveis_decoracao,250.00,97.56,347.56
+00d8d65b666158b633f96054d31af43b,"2017-10-13 19:57:48",anapolis,GO,cool_stuff,94.90,35.98,130.88
+00d94e8901b75ee0d6ef1f87f947b666,"2017-05-01 14:11:11",arapiraca,AL,informatica_acessorios,27.90,20.80,48.70
+00d94e8901b75ee0d6ef1f87f947b666,"2017-05-01 14:11:11",arapiraca,AL,informatica_acessorios,27.90,20.80,48.70
+00d9ac423c9ad6781c0ed04e87666691,"2017-10-03 11:54:16",teresina,PI,beleza_saude,349.90,29.30,379.20
+00dc6ad47477b3b62d3c0acbe98a82a4,"2018-02-24 19:41:24",caruaru,PE,artes,110.99,33.23,144.22
+00df27e666004db9f14bce766fa5327c,"2017-11-18 11:44:56","sao paulo",SP,relogios_presentes,190.83,12.84,203.67
+00dfb074b5c910fbd08e04691c4b712f,"2017-06-08 19:43:35",suzano,SP,ferramentas_jardim,99.50,35.07,134.57
+00e054d0da011d5016f31011af488f4f,"2018-03-11 19:46:58",barueri,SP,esporte_lazer,104.00,14.82,118.82
+00e0bac9f6306d8269770acf4ee4b027,"2018-03-04 23:02:58","santa maria",RS,informatica_acessorios,79.00,15.30,94.30
+00e1426d4c79f2e022570012c1ff57ed,"2018-03-22 18:48:36","ribeirao das neves",MG,beleza_saude,61.99,24.56,86.55
+00e1bdb3f1388c8ed222597ee4fa01e7,"2017-05-15 22:41:31",cachoeirinha,RS,instrumentos_musicais,419.90,17.69,437.59
+00e32e413e017e64ff93a9e800b8e1be,"2018-04-30 09:14:50","sao paulo",SP,moveis_decoracao,299.00,23.17,322.17
+00e365f4fc03d1098841af23d05c17a6,"2018-08-20 09:40:45",cascavel,PR,relogios_presentes,175.00,19.33,194.33
+00e4050fe32e786290a29c61141e979f,"2017-08-12 12:24:41",contagem,MG,fashion_bolsas_e_acessorios,49.90,14.10,64.00
+00e5b655df1cc911466758210325c67c,"2017-07-07 14:20:36","pouso alegre",MG,brinquedos,44.90,11.85,56.75
+00e5b655df1cc911466758210325c67c,"2017-07-07 14:20:36","pouso alegre",MG,brinquedos,44.90,11.85,56.75
+00e63486fad9d24645c9c84ed77c15fa,"2018-08-14 10:19:40","rio de janeiro",RJ,telefonia,38.95,15.37,54.32
+00e6786fee8f476835c151a4d3fa9bf1,"2018-03-10 01:01:15","porto alegre",RS,NULL,159.77,16.00,175.77
+00e6bc6b166eb28b4502c1cad4457248,"2018-07-01 23:18:47",osasco,SP,relogios_presentes,132.90,19.03,151.93
+00e7aeced1d61792368ec7bf8b967a90,"2017-04-13 02:11:17",salvador,BA,beleza_saude,36.85,21.85,58.70
+00e7ee1b050b8499577073aeb2a297a1,"2017-05-16 15:05:35",franca,SP,moveis_escritorio,124.99,21.88,146.87
+00ea33f994bec0bbfda582074083ae12,"2018-06-23 04:04:48",lins,SP,telefonia,94.99,13.33,108.32
+00ea690fe8c5eba029a3884243a02352,"2017-11-25 01:49:52",joviania,GO,moveis_decoracao,32.99,16.11,49.10
+00eb7b95af5ed25aaec66d4ff5295846,"2018-01-04 14:19:02","dores do indaia",MG,perfumaria,89.90,17.07,106.97
+00ec95a58b63378d4cc06d196cdefdf6,"2017-12-24 14:17:08","sao paulo",SP,informatica_acessorios,173.00,14.96,187.96
+00ed64bc080d87b4ab7f0c433bc5e98f,"2017-05-30 18:18:36","rio de janeiro",RJ,NULL,44.90,16.11,61.01
+00eead1d5a799277ef3d6b387b0bebef,"2018-08-27 18:45:54",andradina,SP,consoles_games,85.00,13.26,98.26
+00eef7fe9e315a85d1a61a50cccb2494,"2018-02-11 13:18:12","francisco morato",SP,ferramentas_jardim,49.90,13.37,63.27
+00ef7ed06a55243f3e6a9d373a89eb14,"2018-01-12 16:43:52",manaus,AM,brinquedos,54.99,21.18,76.17
+00efb72d8e18533f736e86770705d094,"2018-06-04 17:40:52",brasilia,DF,beleza_saude,66.99,22.97,89.96
+00f1a34f176151c4dcbd802c244e1072,"2018-08-16 15:21:03","sao paulo",SP,cama_mesa_banho,69.99,14.80,84.79
+00f1bb0af030935db1745ee28367ea26,"2018-08-06 23:19:06","cachoeiro de itapemirim",ES,relogios_presentes,268.90,19.98,288.88
+00f1c7c1542f5f86c3091749d9e939d8,"2017-12-15 23:25:04","para de minas",MG,perfumaria,84.99,16.35,101.34
+00f1cc7439ccb8671133776d1829faf5,"2017-11-22 22:07:04","rio claro",SP,brinquedos,34.99,9.34,44.33
+00f1cc7439ccb8671133776d1829faf5,"2017-11-22 22:07:04","rio claro",SP,brinquedos,34.99,9.34,44.33
+00f1cc7439ccb8671133776d1829faf5,"2017-11-22 22:07:04","rio claro",SP,brinquedos,34.99,9.34,44.33
+00f1cc7439ccb8671133776d1829faf5,"2017-11-22 22:07:04","rio claro",SP,brinquedos,34.99,9.34,44.33
+00f251b943aba645652c7138e4716fee,"2018-08-13 11:18:25","porto alegre",RS,casa_conforto,77.90,23.35,101.25
+00f2a3509bd600bd1a06a48353788d93,"2018-02-25 12:08:45","sao paulo",SP,eletrodomesticos,38.40,9.27,47.67
+00f2c876aa08fbba04199823952e96c1,"2017-04-06 10:21:23","rio de janeiro",RJ,utilidades_domesticas,69.00,17.22,86.22
+00f324f6ec332cd73ef8be4888573662,"2017-06-29 21:47:27",atibaia,SP,cama_mesa_banho,134.90,21.43,156.33
+00f33ee62c15223679d3550e751c37cd,"2017-11-25 16:17:29",brasilia,DF,cama_mesa_banho,39.50,15.11,54.61
+00f426c7214575822c3cb44ea59ef0f6,"2018-07-13 07:40:22",mari,PB,automotivo,71.00,23.65,94.65
+00f57f2ccce2a2e3f393fe8f5e616e0d,"2018-07-08 22:01:30",teresopolis,RJ,casa_construcao,225.00,60.81,285.81
+00f5fbdc777e8198c1ee008122e28ae3,"2017-07-29 17:43:24","santo antonio do planalto",RS,moveis_decoracao,189.00,32.07,221.07
+00f621226c6f4e938348f6f3a71fdc62,"2018-05-09 14:32:45",passos,MG,cool_stuff,199.00,32.79,231.79
+00f6ac4816d12f49026b09f2aa77d15f,"2018-08-06 17:17:40","campo mourao",PR,moveis_decoracao,35.00,19.44,54.44
+00f6ac4816d12f49026b09f2aa77d15f,"2018-08-06 17:17:40","campo mourao",PR,moveis_decoracao,35.00,19.44,54.44
+00f6ac4816d12f49026b09f2aa77d15f,"2018-08-06 17:17:40","campo mourao",PR,moveis_decoracao,35.00,19.44,54.44
+00f6dbc6195397197ee147ee45607a2c,"2017-05-01 17:23:57",jaboticabal,SP,telefonia,49.90,14.52,64.42
+00f7c5b41250e0126ced62d612ff4711,"2018-01-11 10:30:03",piripiri,PI,esporte_lazer,45.00,35.67,80.67
+00f86b368251d739f1896d41469b2b7a,"2018-08-17 23:15:06","passo fundo",RS,construcao_ferramentas_construcao,39.97,18.38,58.35
+00f86b368251d739f1896d41469b2b7a,"2018-08-17 23:15:06","passo fundo",RS,construcao_ferramentas_construcao,39.97,18.38,58.35
+00f86b368251d739f1896d41469b2b7a,"2018-08-17 23:15:06","passo fundo",RS,construcao_ferramentas_construcao,39.97,18.38,58.35
+00f8fc0cb9d9b7813f1f54fbd75426f1,"2018-01-22 10:45:15",mallet,PR,livros_interesse_geral,149.00,14.77,163.77
+00f98eaeddb9debc8df8cb27e08216d4,"2017-10-18 17:40:28","sao paulo",SP,perfumaria,51.60,9.34,60.94
+00f9b0236a85fb8a06fbd9b9c53fddd8,"2018-04-22 15:59:19",osasco,SP,beleza_saude,146.90,19.72,166.62
+00f9b6769c6648ac08bf43081d1f2b07,"2018-05-12 09:34:32",pindamonhangaba,SP,informatica_acessorios,79.90,9.71,89.61
+00faa6afcde74aaa630e1d2fda2bb0f7,"2018-08-01 13:24:27","sao gabriel da palha",ES,artigos_de_festas,22.50,18.26,40.76
+00fb055886536063afa0dbee07a0944f,"2017-05-24 09:04:32","rio de janeiro",RJ,brinquedos,11.90,16.79,28.69
+00fb055886536063afa0dbee07a0944f,"2017-05-24 09:04:32","rio de janeiro",RJ,brinquedos,11.90,16.79,28.69
+00fb278a99144cc1004b3ed1452ff5e1,"2017-03-05 09:31:07",ubatuba,SP,telefonia,19.99,10.96,30.95
+00fbcd8b120e5706c58b9d1a0026a7da,"2017-11-14 12:48:34","sao bento do sul",SC,informatica_acessorios,7.90,16.11,24.01
+00fc308dd7f0937682698becaa9dcc45,"2018-08-20 19:51:32","belo horizonte",MG,utilidades_domesticas,85.71,18.40,104.11
+00fcf938cde49ae138942b632ed62393,"2018-01-11 01:04:44","faxinal dos guedes",SC,cool_stuff,29.50,20.84,50.34
+00fdb72e467da6f3b000b19b368a6cf6,"2017-10-24 21:31:18","governador valadares",MG,utilidades_domesticas,18.25,17.60,35.85
+00fe20fc069833ab95021b46d6862646,"2018-04-25 21:35:14","rio de janeiro",RJ,relogios_presentes,142.00,8.02,150.02
+00fed9e582d5a3e38566872eec164ac6,"2017-09-26 14:49:01","santo antonio de padua",RJ,cama_mesa_banho,179.99,26.10,206.09
+00fed9e582d5a3e38566872eec164ac6,"2017-09-26 14:49:01","santo antonio de padua",RJ,cama_mesa_banho,179.99,26.10,206.09
+00ff0cf5583758e6964723e42f111bf4,"2017-04-10 00:45:56",florianopolis,SC,beleza_saude,154.90,15.25,170.15
+010061e3aa0c6ed5e393dda0652bbee8,"2017-11-13 09:49:19","sao paulo",SP,perfumaria,299.00,10.29,309.29
+01006620eb4732deec44be4b0d9e33cd,"2017-10-14 21:34:35","rio de janeiro",RJ,cama_mesa_banho,126.99,18.14,145.13
+010078e0913f48d014483bd856c01ca1,"2017-11-26 14:52:03","sao paulo",SP,cama_mesa_banho,49.89,8.72,58.61
+01015fb6493ea5b9ba105c80b5452da1,"2018-01-09 21:01:41","sao paulo",SP,utilidades_domesticas,8.00,11.85,19.85
+0101aea69a09e1aa32caa6dbaba98503,"2018-05-26 13:07:51","rio de janeiro",RJ,casa_conforto,84.00,10.90,94.90
+01029b44abe6e15c8df48b1b759ab437,"2018-06-27 22:24:29",santos,SP,moveis_decoracao,78.00,15.85,93.85
+0103878b7ed86b6ec873cfae01379472,"2018-08-16 00:03:16","bonfim paulista",SP,cama_mesa_banho,229.99,35.37,265.36
+01074135a88ffa5978eaadfc7f482f2b,"2018-03-30 10:53:54",montalvania,MG,esporte_lazer,89.90,26.71,116.61
+0108c64ec135e4a7a75e9b5102af9bfa,"2018-01-29 08:26:22","campo grande",MS,utilidades_domesticas,165.00,28.53,193.53
+0108fba93678555ad1cec9c267848187,"2017-06-04 21:48:02","sao paulo",SP,esporte_lazer,199.00,20.12,219.12
+01094e169d4b14edaf6954eeddb83633,"2017-09-27 13:54:33",gurupi,TO,brinquedos,79.90,28.96,108.86
+010a35dc7fc3808a03d243d2fd8c6e35,"2017-12-16 18:02:38",guarulhos,SP,NULL,122.99,9.06,132.05
+010ab3b1993057e91f825c672375a66d,"2017-02-20 08:19:21","rio de janeiro",RJ,relogios_presentes,139.90,15.15,155.05
+010b0f6bd323a9effd095a743e660f26,"2017-07-18 12:56:38","sao paulo",SP,telefonia,27.99,8.72,36.71
+010b143d83a59b355cd5a75c0f0fd785,"2017-08-30 23:28:35",ariquemes,RO,agro_industria_e_comercio,22.00,34.15,56.15
+010b143d83a59b355cd5a75c0f0fd785,"2017-08-30 23:28:35",ariquemes,RO,agro_industria_e_comercio,22.00,34.15,56.15
+010b143d83a59b355cd5a75c0f0fd785,"2017-08-30 23:28:35",ariquemes,RO,agro_industria_e_comercio,22.00,34.15,56.15
+010b143d83a59b355cd5a75c0f0fd785,"2017-08-30 23:28:35",ariquemes,RO,agro_industria_e_comercio,22.00,34.15,56.15
+010c995323bc17d8156fbe2c37fed63e,"2017-03-25 19:18:00",guapiacu,SP,eletronicos,42.00,14.12,56.12
+010d14f76a229c295260e4ca4744acc7,"2017-12-01 19:46:28",curitiba,PR,eletronicos,27.90,16.79,44.69
+010d15deea8cae96ae86ea8097917a17,"2018-04-05 15:04:05",fortaleza,CE,relogios_presentes,279.90,20.65,300.55
+010d6db2f77220b394f147836c94f27b,"2018-07-11 16:56:46","nova iguacu",RJ,consoles_games,14.90,15.23,30.13
+010e04b5f879320f29a9bd6ca41abc94,"2018-02-17 12:50:20",diadema,SP,industria_comercio_e_negocios,104.00,15.48,119.48
+010e7dda85fff564e8b7076ae3928efb,"2017-11-27 14:26:40","belo horizonte",MG,ferramentas_jardim,49.00,17.67,66.67
+010e7dda85fff564e8b7076ae3928efb,"2017-11-27 14:26:40","belo horizonte",MG,ferramentas_jardim,49.00,17.67,66.67
+010ef5b0279d7512e7343cb775e423c0,"2018-04-17 11:28:08",barueri,SP,automotivo,59.90,14.51,74.41
+010efe60bdadc9261d1902f3c1dda5f3,"2018-06-07 16:46:09","entre rios de minas",MG,informatica_acessorios,110.00,18.65,128.65
+010f223ddbec749e95ef3f5414f9c4ee,"2018-06-08 18:57:42",brasilia,DF,relogios_presentes,79.00,18.43,97.43
+010fadb12341d8253d920362fc8f7a16,"2018-02-09 17:28:05","santana de parnaiba",SP,malas_acessorios,39.90,14.10,54.00
+010ff1cfe12f3094577e72b7bcecdf98,"2017-10-11 23:05:00","sao jose do rio preto",SP,consoles_games,249.00,13.24,262.24
+0110688c40ff035d672af3aac1f38f10,"2018-02-01 14:20:22","rio de janeiro",RJ,moveis_cozinha_area_de_servico_jantar_e_jardim,379.00,79.94,458.94
+011080783e02d05b26c8c158b3653a42,"2018-06-14 15:22:53",guaratingueta,SP,NULL,33.90,13.82,47.72
+011105c3b5b8693eda1bfb1f152cec2a,"2017-07-31 13:45:07","nova laranjeiras",PR,automotivo,208.10,43.49,251.59
+011108c8a3d6eee6807f48a2e639439f,"2017-04-25 17:25:23","ferraz de vasconcelos",SP,NULL,593.36,98.13,691.49
+01115c06246220def210911556bdc0e5,"2018-03-14 09:20:38","belo horizonte",MG,cama_mesa_banho,52.50,19.34,71.84
+01115c06246220def210911556bdc0e5,"2018-03-14 09:20:38","belo horizonte",MG,cama_mesa_banho,52.50,19.34,71.84
+011331376a4c6cc7a9e5bc165ec169d0,"2017-06-23 13:03:34",suzano,SP,beleza_saude,66.00,78.63,144.63
+011375f941b3695c3c3ee58bfe0d3655,"2017-09-23 17:59:17",petropolis,RJ,automotivo,127.48,16.81,144.29
+0113affd907a209209ab08413bb54226,"2018-07-09 20:46:49",araguaina,TO,beleza_saude,122.99,63.11,186.10
+0113c9989fe6e5007795daec0633b405,"2018-06-25 13:18:44","sao paulo",SP,esporte_lazer,49.00,15.44,64.44
+0113c9989fe6e5007795daec0633b405,"2018-06-25 13:18:44","sao paulo",SP,esporte_lazer,49.00,15.44,64.44
+011405ae7b89def8ffb3468eb29c299d,"2018-05-04 13:39:26",embu-guacu,SP,automotivo,29.99,7.87,37.86
+01144cadcf64b6427f0a6580a3033220,"2018-02-03 00:01:19",viradouro,SP,beleza_saude,59.90,24.70,84.60
+01144cadcf64b6427f0a6580a3033220,"2018-02-03 00:01:19",viradouro,SP,beleza_saude,62.00,24.70,86.70
+0114835d7f0b3f674b70a989411e31c1,"2017-08-31 16:17:50","sao paulo",SP,beleza_saude,102.00,10.13,112.13
+01156b662f3f47b249b5a8881d205f08,"2017-09-13 20:36:57",alvorada,RS,eletronicos,27.90,15.10,43.00
+0115abf6b892040abfdd5bdfcb6b2c51,"2017-04-20 12:32:37","sao paulo",SP,informatica_acessorios,196.00,11.98,207.98
+0115d160c5fbd758a139ff90821db60d,"2017-08-29 19:14:43","patos de minas",MG,construcao_ferramentas_construcao,389.00,22.63,411.63
+0115f8bb1dc16d3fac863ce1deb037b6,"2017-06-30 19:13:15",indaiatuba,SP,cama_mesa_banho,119.99,16.47,136.46
+011667ae100a333a3051c9a23e3f0283,"2017-11-29 10:42:47",contagem,MG,telefonia,27.99,14.10,42.09
+011724d1afbd91844302627f79a66800,"2018-08-09 18:32:00",carapicuiba,SP,cama_mesa_banho,54.99,14.70,69.69
+0119e98feb97441cb456c010c25b04ff,"2018-01-22 11:52:53","belo horizonte",MG,informatica_acessorios,88.90,16.06,104.96
+011a43bc9bb525517251ebb3ebc99b69,"2018-04-25 18:15:05","sao paulo",SP,cama_mesa_banho,899.00,21.20,920.20
+011a56023faf5bbb9af634e20a85f7bc,"2017-05-10 06:54:05","montes claros",MG,ferramentas_jardim,120.00,17.28,137.28
+011abf147a69ba486bae3a74b6cd1814,"2017-05-12 11:19:47",brasilia,DF,brinquedos,279.99,16.72,296.71
+011af0959ebf2b09a062867811dc63b5,"2017-08-06 17:35:16","sao paulo",SP,utilidades_domesticas,59.00,15.16,74.16
+011b142c9e082a5c1d10e0a88cd9c8e8,"2018-03-23 11:43:13","sao luis",MA,perfumaria,243.37,53.83,297.20
+011b8dd4f8c36fd4fcf50643ce91d58a,"2017-07-07 22:00:51","sao paulo",SP,relogios_presentes,249.48,16.50,265.98
+011bf86f1b7dacebda2c874333cf656b,"2018-03-09 19:44:33",camboriu,SC,moveis_decoracao,35.00,19.32,54.32
+011bf86f1b7dacebda2c874333cf656b,"2018-03-09 19:44:33",camboriu,SC,moveis_decoracao,35.00,19.32,54.32
+011c899816ea29773525bd3322dbb6aa,"2018-04-30 15:02:34",niteroi,RJ,relogios_presentes,99.90,0.00,99.90
+011e6e76dd0cd56d26b5b0cb036e80a8,"2018-04-08 17:34:16","sao jose dos campos",SP,informatica_acessorios,14.99,8.29,23.28
+011f9dff2545a2cf8ac1809faed3ec88,"2017-08-01 19:00:07","belo horizonte",MG,cama_mesa_banho,109.73,16.53,126.26
+011fcb4fabb3e142579ad63472b11227,"2018-02-10 10:45:57",niteroi,RJ,eletronicos,9.00,14.10,23.10
+0120e3dd2696a3bbb68dc2860815f7f2,"2018-03-26 11:47:03","rio de janeiro",RJ,eletroportateis,239.00,19.25,258.25
+01218a8a807fc187849529e6f12237a9,"2017-10-22 23:06:06",pinhais,PR,informatica_acessorios,13.99,16.11,30.10
+0121cfa7c946e6589f50d7012d3eb5eb,"2017-08-30 11:47:28",lins,SP,bebes,29.99,16.79,46.78
+012219b6d6d034eb359fc74730a080db,"2018-05-10 00:18:33","teofilo otoni",MG,brinquedos,189.99,27.41,217.40
+012248555cb0bf51df99199cef81d562,"2018-02-01 17:31:00",salvador,BA,relogios_presentes,55.00,15.83,70.83
+0122e81ff800460e44bb9c983ff2a2fd,"2018-03-16 11:58:58",curitiba,PR,eletronicos,58.99,15.29,74.28
+0123098b96f3d4014545642be53d891c,"2017-08-15 11:02:55",cotia,SP,moveis_decoracao,99.90,17.18,117.08
+01235dc626dcf13283207ba7f36a959a,"2018-07-24 09:57:43","sao paulo",SP,bebes,25.99,5.31,31.30
+01235dc626dcf13283207ba7f36a959a,"2018-07-24 09:57:43","sao paulo",SP,bebes,25.99,9.57,35.56
+01237c761ffb72594a466ed514518af0,"2018-07-05 22:40:15","belo horizonte",MG,automotivo,107.90,18.56,126.46
+0123a055aa66357326dd6db066592a7d,"2018-04-24 14:11:16","sao jose do rio preto",SP,ferramentas_jardim,53.90,33.93,87.83
+0123a055aa66357326dd6db066592a7d,"2018-04-24 14:11:16","sao jose do rio preto",SP,ferramentas_jardim,53.90,33.93,87.83
+0124e0c5bfae1979838a91e47df53f14,"2018-02-08 15:31:37","sao jose do rio preto",SP,ferramentas_jardim,49.90,12.48,62.38
+0124f01177fc17cf20e1974621fd759a,"2017-05-13 14:03:25",castilho,SP,informatica_acessorios,185.81,17.06,202.87
+01255808a3d38a8dd69aa93265a4cb88,"2018-01-22 12:01:23",contagem,MG,fashion_bolsas_e_acessorios,501.90,17.26,519.16
+012670c73246a753cbde0a215c2b9e8f,"2018-03-02 19:01:27","rio de janeiro",RJ,eletronicos,97.90,16.94,114.84
+0128412231f9fe9d7e944eea5392fc6b,"2018-08-22 15:38:10","santo andre",SP,esporte_lazer,76.00,18.83,94.83
+012973f4cb6743d00d7e2644ddc8804c,"2017-01-27 22:02:29","sao paulo",SP,alimentos,15.32,18.00,33.32
+012a238ab54294a3b365812ccc82b135,"2017-09-07 18:21:44",campinas,SP,moveis_decoracao,45.90,12.65,58.55
+012a238ab54294a3b365812ccc82b135,"2017-09-07 18:21:44",campinas,SP,moveis_decoracao,45.90,12.71,58.61
+012a238ab54294a3b365812ccc82b135,"2017-09-07 18:21:44",campinas,SP,moveis_decoracao,45.90,12.71,58.61
+012b3f6ab7776a8ab3443a4ad7bef2e6,"2018-05-04 21:18:05","cachoeiro de itapemirim",ES,ferramentas_jardim,53.90,0.00,53.90
+012b3f6ab7776a8ab3443a4ad7bef2e6,"2018-05-04 21:18:05","cachoeiro de itapemirim",ES,ferramentas_jardim,53.90,0.00,53.90
+012bea13f9a355c983efb59a3f23583a,"2017-11-24 16:17:39","sao vendelino",RS,telefonia,21.99,15.10,37.09
+012d8cbea490e6102cee6a2088aaa785,"2017-10-19 21:07:15","sao gabriel",RS,malas_acessorios,83.90,28.99,112.89
+012dc9e42da722d22e32c618a2521bec,"2018-04-04 14:19:18",hortolandia,SP,malas_acessorios,49.99,8.88,58.87
+012e93f8170eb75b2f2f650629d04517,"2018-02-01 23:27:28",vitoria,ES,fashion_bolsas_e_acessorios,50.00,15.10,65.10
+012ea594e035047289b3e7c3f8b90cef,"2018-05-03 21:10:55","sao paulo",SP,moveis_decoracao,61.20,11.15,72.35
+012eab2625c5f8aaac6f37f2c19ef62f,"2017-11-04 00:38:14","rio de janeiro",RJ,construcao_ferramentas_seguranca,81.90,15.32,97.22
+012f255bd5034b8e7fb3c91566a91cc8,"2017-10-06 09:42:12",botucatu,SP,cama_mesa_banho,79.90,12.90,92.80
+012f29911fcd2f1209d937741a6bbc6f,"2017-05-16 15:39:55",piumhii,MG,NULL,27.99,14.08,42.07
+012f2c4ca09b101a73e18957c3294cd6,"2017-05-07 22:23:30","mogi das cruzes",SP,ferramentas_jardim,1820.00,81.62,1901.62
+013037c3f1773cc8fdbaf8ff54d8013b,"2017-03-28 15:15:18","candido mota",SP,utilidades_domesticas,15.99,14.52,30.51
+013056cfe49763c6f66bda03396c5ee3,"2018-02-14 12:48:24","sao paulo",SP,esporte_lazer,240.00,14.70,254.70
+01311f2795d8463a11f9422173687696,"2017-10-25 16:10:01","rio de janeiro",RJ,ferramentas_jardim,89.99,38.47,128.46
+0132158c30672a8c52997a2492613ec2,"2017-03-13 23:23:23","rio de janeiro",RJ,perfumaria,399.90,13.41,413.31
+0132451f29a10b66a5cf1bacc85f9afe,"2017-11-08 17:08:56","sao goncalo",RJ,cama_mesa_banho,89.90,17.88,107.78
+0132451f29a10b66a5cf1bacc85f9afe,"2017-11-08 17:08:56","sao goncalo",RJ,cama_mesa_banho,89.90,17.88,107.78
+0132d77609dd6e1867515ec57d898c10,"2017-09-27 01:15:38","sao luis",MA,moveis_decoracao,78.00,21.35,99.35
+0132f39e8ad9b42ad2d41c847f44c0ed,"2018-07-05 14:49:56","sao paulo",SP,beleza_saude,28.80,8.36,37.16
+0132fef017ccf586491ca3685de667df,"2018-06-06 08:51:20","santa barbara d'oeste",SP,informatica_acessorios,67.99,8.88,76.87
+01336d091c57d8be1feca330c5f047bd,"2017-06-19 20:08:40","belo horizonte",MG,esporte_lazer,65.00,25.73,90.73
+0133a47b53fee66218790a8d7dcab993,"2018-04-20 19:05:03","porto alegre",RS,cool_stuff,89.99,18.21,108.20
+0135675503322d804abef7ec5ed4824b,"2017-10-22 19:23:17","morro reuter",RS,beleza_saude,104.99,17.98,122.97
+01358622f65717728b3b2ec2cf4e8812,"2017-10-28 22:00:08","sao paulo",SP,perfumaria,13.99,7.78,21.77
+0136390286be8a34efdc801ed150568f,"2017-07-16 12:26:05","sao caetano do sul",SP,automotivo,3.49,16.79,20.28
+0136390286be8a34efdc801ed150568f,"2017-07-16 12:26:05","sao caetano do sul",SP,automotivo,3.49,16.79,20.28
+0136bcc7370d7fdf44bd916a6dd583c6,"2018-05-20 19:31:30","sao paulo",SP,brinquedos,29.99,16.32,46.31
+01380d0df5b7dc8bd13f2266a57bd42c,"2017-04-17 19:32:46",piracicaba,SP,ferramentas_jardim,16.90,10.96,27.86
+013a98b3a668bcef05b98898177f6923,"2018-08-11 23:17:37",mendes,RJ,cama_mesa_banho,63.00,23.35,86.35
+013a98b3a668bcef05b98898177f6923,"2018-08-11 23:17:37",mendes,RJ,cama_mesa_banho,89.00,23.35,112.35
+013aa6ba5077072401773f83f1ee6408,"2018-07-25 11:31:15",joinville,SC,beleza_saude,159.00,19.21,178.21
+013b811ba81339b7634ab5231c547e6a,"2017-10-24 22:31:05",contagem,MG,brinquedos,99.99,16.95,116.94
+013bc5ce14f856d31efc8bebdc3a278f,"2017-02-06 19:12:50","sao paulo",SP,beleza_saude,23.89,8.72,32.61
+013bc77d3ca5fba084a241fdcb307393,"2018-01-17 00:23:17","porto alegre",RS,cama_mesa_banho,21.99,15.10,37.09
+013d92e415d1de7bf3b3b706f1b6d292,"2018-01-25 13:53:06","sao francisco do sul",SC,cool_stuff,188.00,16.07,204.07
+013e9c654a339d80b53513da3c1ea437,"2017-06-18 13:48:48",arandu,SP,utilidades_domesticas,109.90,13.11,123.01
+01405161cfdf60dd80df1f393a2796d5,"2018-08-09 21:16:21","sao paulo",SP,cama_mesa_banho,59.90,14.73,74.63
+014176e9538672a32d2a9b73bf53a31f,"2017-12-01 11:01:28","ouro fino",MG,brinquedos,139.90,16.74,156.64
+01422b2c3c27fa3bc464e72eaed9676b,"2018-04-09 10:11:17",macae,RJ,automotivo,28.49,18.23,46.72
+01428962dce3b65e5433eaeb16c0f48f,"2017-07-13 14:39:29","passo fundo",RS,informatica_acessorios,154.91,46.67,201.58
+01428962dce3b65e5433eaeb16c0f48f,"2017-07-13 14:39:29","passo fundo",RS,informatica_acessorios,154.91,46.67,201.58
+0143924743f240e1fdcd6a8918fbe147,"2017-07-18 17:52:06",guarulhos,SP,cool_stuff,99.99,11.90,111.89
+014405982914c2cde2796ddcf0b8703d,"2017-07-26 17:38:47",mesquita,RJ,perfumaria,27.90,3.81,31.71
+014405982914c2cde2796ddcf0b8703d,"2017-07-26 17:38:47",mesquita,RJ,esporte_lazer,21.33,25.39,46.72
+01442602b15d4127a84ca6ac1507ee2d,"2018-07-29 14:13:19","vila velha",ES,relogios_presentes,504.00,19.72,523.72
+01443cd06ea8bce82c554a46f307459f,"2018-01-03 10:43:02","rio de janeiro",RJ,cama_mesa_banho,25.00,14.10,39.10
+014872cb0c4fc7695c70484966baa65c,"2018-03-09 17:31:31","belo horizonte",MG,utilidades_domesticas,54.90,23.31,78.21
+014872cb0c4fc7695c70484966baa65c,"2018-03-09 17:31:31","belo horizonte",MG,utilidades_domesticas,54.90,23.31,78.21
+014872cb0c4fc7695c70484966baa65c,"2018-03-09 17:31:31","belo horizonte",MG,utilidades_domesticas,54.90,23.31,78.21
+014872cb0c4fc7695c70484966baa65c,"2018-03-09 17:31:31","belo horizonte",MG,utilidades_domesticas,54.90,23.31,78.21
+0148d3df00cebda592d4e5f966e300cc,"2017-08-19 19:08:26","sao paulo",SP,utilidades_domesticas,5.53,11.85,17.38
+0148d3df00cebda592d4e5f966e300cc,"2017-08-19 19:08:26","sao paulo",SP,utilidades_domesticas,5.53,11.85,17.38
+0148d3df00cebda592d4e5f966e300cc,"2017-08-19 19:08:26","sao paulo",SP,utilidades_domesticas,5.53,11.85,17.38
+0148d3df00cebda592d4e5f966e300cc,"2017-08-19 19:08:26","sao paulo",SP,utilidades_domesticas,5.53,11.85,17.38
+0148d3df00cebda592d4e5f966e300cc,"2017-08-19 19:08:26","sao paulo",SP,utilidades_domesticas,5.53,11.85,17.38
+01490a4bdacbafe6de009b317a0c8bf6,"2018-06-12 13:46:53",niteroi,RJ,cama_mesa_banho,127.45,23.69,151.14
+0149c597dcc0963d7315f904495b631c,"2018-04-26 00:35:14",embu-guacu,SP,eletrodomesticos,29.00,8.88,37.88
+014a0793ab3d930d6f3b206cee474af4,"2018-06-24 22:49:54","rio de janeiro",RJ,informatica_acessorios,19.90,18.24,38.14
+014ac3cfd0e55bdc2cdd12aa181b00cb,"2018-08-05 09:19:13","sao paulo",SP,bebes,135.00,23.75,158.75
+014bd8ca0827935402ac39f2751b2fcd,"2018-05-09 12:47:39","sao paulo",SP,perfumaria,119.90,15.72,135.62
+014e36af18c280a94d880a16b2f00713,"2017-11-01 18:14:32",uberaba,MG,informatica_acessorios,30.00,12.69,42.69
+014e36af18c280a94d880a16b2f00713,"2017-11-01 18:14:32",uberaba,MG,informatica_acessorios,30.00,12.69,42.69
+014e78d1239f19fdcafd760d3e52f923,"2018-01-26 10:45:35","porto alegre",RS,eletronicos,14.40,14.10,28.50
+014e7d12255fc66b5ea5e6c93eb4be7b,"2018-01-26 10:54:11","rio de janeiro",RJ,cama_mesa_banho,79.99,14.31,94.30
+014f1e63f9bd4f5578edcf4e5c305a0a,"2017-04-09 20:17:53","lagoa santa",MG,informatica_acessorios,129.90,18.34,148.24
+014fc889637133d9075190ba873dfc03,"2018-01-18 14:36:40","sao paulo",SP,telefonia,37.99,7.78,45.77
+014ffbfe2df4c96a2b063d084583978f,"2017-11-23 22:36:25",barueri,SP,relogios_presentes,79.00,15.30,94.30
+0150004d4d8eb63f9948de164da34e34,"2018-05-15 15:13:06","sao paulo",SP,papelaria,219.90,20.51,240.41
+01500f2503fa84279982d9d87750021a,"2017-09-09 20:02:13",campinas,SP,relogios_presentes,19.90,12.69,32.59
+015183dcb37f19e0456905fa5aac0b69,"2017-03-06 09:23:13","sao paulo",SP,automotivo,169.00,20.09,189.09
+015183dcb37f19e0456905fa5aac0b69,"2017-03-06 09:23:13","sao paulo",SP,automotivo,147.90,16.71,164.61
+0152de20f6e09fb1133847df8babd490,"2018-08-07 22:42:13","sao paulo",SP,telefonia,211.05,14.14,225.19
+0152f10d04554388634b75f079f069fc,"2017-09-17 09:58:40","sao paulo",SP,cool_stuff,610.00,37.54,647.54
+015975a1ff4fdab8ae6f42eaaffd39fb,"2018-01-09 20:58:34",piacabucu,AL,papelaria,129.00,38.45,167.45
+0159b449009b3f8748ed7c56e9d84afe,"2017-12-26 13:38:48",guarulhos,SP,beleza_saude,16.00,7.78,23.78
+0159c6355a4e32f6ac68d838e2228150,"2018-06-15 13:41:08","santana de parnaiba",SP,moveis_cozinha_area_de_servico_jantar_e_jardim,189.00,53.11,242.11
+015a7c64361928a0782ec0e705174b6d,"2018-06-17 19:54:47","liberato salzano",RS,telefonia,12.99,18.23,31.22
+015dd4d6681d1d15c0afebef64a0a092,"2017-11-07 21:29:02","sao paulo",SP,bebes,109.90,11.97,121.87
+015e051dbb2407d4bd305635e46b732f,"2018-07-30 19:05:20",brasilia,DF,relogios_presentes,29.00,15.30,44.30
+015e6682b50c824bfdab6b866f937936,"2018-01-23 16:03:56","sao paulo",SP,cool_stuff,159.90,8.37,168.27
+015ed18d7ea7ca5c14f3c1decc55daf1,"2018-05-24 12:31:24","sao paulo",SP,cama_mesa_banho,59.90,9.26,69.16
+015f079801c424fda3edc48be99267de,"2017-04-06 21:55:36",hidrolandia,CE,perfumaria,292.90,26.54,319.44
+015fb6b5f739788434fa690540f90f19,"2017-01-31 13:06:05","sapucaia do sul",RS,moveis_escritorio,143.00,94.98,237.98
+015fb6b5f739788434fa690540f90f19,"2017-01-31 13:06:05","sapucaia do sul",RS,moveis_escritorio,143.00,94.98,237.98
+01614e3e58906ab6c7e2f27e9b349f1a,"2017-10-02 20:49:29",santos,SP,utilidades_domesticas,52.90,9.09,61.99
+0161962c6c561d3acfaa3e2db9a14f96,"2017-09-12 13:29:37",birigui,SP,moveis_decoracao,99.90,25.54,125.44
+01625f404436eb3cb98cba1e9433db29,"2017-06-08 08:52:08","joao pessoa",PB,telefonia,49.00,34.15,83.15
+01633cfec0376ac9f2606e271ede5574,"2017-02-23 12:10:14",coribe,BA,moveis_decoracao,99.90,24.90,124.80
+01643942766bdec224d5593041f714e6,"2017-08-05 00:17:35",brasilia,DF,informatica_acessorios,32.50,15.10,47.60
+016495aaab3fb481dc9decab2b4fdbfb,"2017-11-19 17:51:15",hortolandia,SP,livros_interesse_geral,15.00,7.78,22.78
+01667048de265bad400b945f29b52526,"2017-07-01 12:25:09","coronel fabriciano",MG,casa_conforto,230.00,16.36,246.36
+0166ae6ff6d450bbac3eb4ed2885c0f8,"2018-06-21 13:30:54","sao paulo",SP,moveis_decoracao,79.99,9.76,89.75
+0166cc8756d58b4a30fb49de83527120,"2018-02-08 21:09:18",jundiai,SP,telefonia,29.99,7.78,37.77
+016726239765c18f66826453f39c64e3,"2017-06-14 09:16:44","sao paulo",SP,cama_mesa_banho,219.99,15.14,235.13
+016754282c7690ebd6658f9f8e0a49bb,"2017-06-06 12:35:13","sao paulo",SP,beleza_saude,59.99,7.78,67.77
+01677846a819fff5fc22d43d61e58367,"2018-05-03 10:12:15","rio de janeiro",RJ,esporte_lazer,120.00,7.87,127.87
+0167c361757c75999575cfdd8f8695f5,"2018-03-15 11:46:10","rio de janeiro",RJ,cama_mesa_banho,139.00,23.55,162.55
+0168a7f186c1f066748d15d8c51f489a,"2017-05-13 18:14:49",suzano,SP,utilidades_domesticas,149.90,8.30,158.20
+01699d74ff89d35f15093f83d7783c39,"2018-04-18 16:37:26","juiz de fora",MG,pet_shop,139.00,22.68,161.68
+016a6dbc80aea6e2d217d2bedbc7b59e,"2017-04-13 01:39:11",guaruja,SP,cool_stuff,99.99,12.09,112.08
+016a938f2b34aa5ef05027fc83f5b81b,"2018-01-23 21:47:21","rio de janeiro",RJ,eletroportateis,299.00,22.58,321.58
+016a938f2b34aa5ef05027fc83f5b81b,"2018-01-23 21:47:21","rio de janeiro",RJ,eletroportateis,299.00,22.58,321.58
+016b1af508245e59ef75d83e3fe20a92,"2017-04-06 17:19:53",roncador,PR,cool_stuff,129.99,17.65,147.64
+016b451bbcd4f0766dcbeb082cfe89db,"2018-01-09 11:25:46","porto alegre",RS,moveis_cozinha_area_de_servico_jantar_e_jardim,379.00,36.96,415.96
+016befe103ce7c9e5b1b7ef359777eea,"2017-09-03 10:11:52","sao bento do sapucai",SP,relogios_presentes,49.00,11.85,60.85
+016c6bb57a9de6b4e8f938fa6dde61b3,"2017-11-27 09:27:08","frederico westphalen",RS,papelaria,129.90,16.67,146.57
+016d1bdf6efab4f6b805df1c03043113,"2017-10-04 20:26:53","sao luis",MA,informatica_acessorios,36.90,34.15,71.05
+016dee69b3de35a39bfccee5309307c3,"2017-01-14 16:35:59",passos,MG,moveis_decoracao,45.00,17.19,62.19
+016e4acfc34b9f2abc69795f47c92f0e,"2017-09-15 13:53:55","sao paulo",SP,telefonia,45.00,7.78,52.78
+016f868b096c236312e8bcb818ccd11d,"2018-01-27 19:24:57","mogi mirim",SP,cool_stuff,29.99,7.78,37.77
+016fbc333d66b414be541c6159576c40,"2018-05-30 18:09:10","rio de janeiro",RJ,esporte_lazer,84.90,18.52,103.42
+016ff85737c2072ab00a705cd8f87799,"2018-01-02 11:12:14",brasilia,DF,moveis_decoracao,75.00,20.02,95.02
+0170e40334131d971605ae70efb33e4f,"2018-07-18 07:17:35","ipora do oeste",SC,informatica_acessorios,19.00,18.23,37.23
+0170fdd7ac7c7bbad5308207bd25a679,"2017-07-04 17:46:16",cotia,SP,telefonia_fixa,34.99,7.78,42.77
+0171835bbc71bcfacc26e9f59d56b62c,"2017-06-24 10:52:28","rio de janeiro",RJ,utilidades_domesticas,59.90,21.26,81.16
+01719300f9ca182b8361556a3873d8ed,"2017-08-28 10:15:59",feliz,RS,cama_mesa_banho,85.90,17.85,103.75
+0171ca1dc94d8ebde8bbd3b686f44c41,"2018-04-27 19:50:37","sao paulo",SP,moveis_decoracao,64.90,19.42,84.32
+01721e0729fcb75ab238248fdbb48eeb,"2018-03-19 13:31:24","sao jose",SC,relogios_presentes,219.00,24.11,243.11
+01725657be56c432d5aaa2f914ae2c56,"2017-10-17 08:52:14","rio de janeiro",RJ,utilidades_domesticas,138.00,25.81,163.81
+0173932ad60ecb31c620fc523d9f40bd,"2017-10-17 15:25:12",vassouras,RJ,utilidades_domesticas,30.90,15.10,46.00
+0173e291db71c3e688829f7f03e2d34a,"2017-07-07 00:29:18",itapema,SC,informatica_acessorios,31.90,16.79,48.69
+017499de14d22ef9e9a83ca54727480e,"2017-07-11 15:58:41",curitibanos,SC,utilidades_domesticas,71.00,10.70,81.70
+017499de14d22ef9e9a83ca54727480e,"2017-07-11 15:58:41",curitibanos,SC,utilidades_domesticas,101.00,26.75,127.75
+0176a6846bcb3b0d3aa3116a9a768597,"2017-12-25 10:40:52","sao paulo",SP,esporte_lazer,45.90,7.78,53.68
+0176d7e16d1bd14cde42d9d3a24e525b,"2017-08-15 20:57:47",cruzeiro,SP,informatica_acessorios,35.00,16.11,51.11
+0176d7e16d1bd14cde42d9d3a24e525b,"2017-08-15 20:57:47",cruzeiro,SP,informatica_acessorios,35.00,16.11,51.11
+0176e50f3853fa068127afa3daff6402,"2017-12-14 16:45:18","frederico westphalen",RS,cama_mesa_banho,59.90,15.17,75.07
+01786fff06f2f7e8a83950c4b3b424ea,"2017-12-16 12:04:31",campinas,SP,informatica_acessorios,59.90,9.34,69.24
+01787af385123b93ba50c5f05530ee12,"2018-05-15 17:33:50","sao paulo",SP,cine_foto,49.80,7.39,57.19
+01787af385123b93ba50c5f05530ee12,"2018-05-15 17:33:50","sao paulo",SP,cine_foto,49.80,7.39,57.19
+0178ff2480e2e8fb84d456dd3dc3d777,"2018-03-25 13:48:39","sao paulo",SP,beleza_saude,7.50,7.39,14.89
+0178ff2480e2e8fb84d456dd3dc3d777,"2018-03-25 13:48:39","sao paulo",SP,beleza_saude,7.50,7.39,14.89
+0179a3003c894f1dd3b1ddda5d1f8a12,"2017-05-23 16:23:30","aguas formosas",MG,casa_conforto,89.90,15.33,105.23
+0179a3003c894f1dd3b1ddda5d1f8a12,"2017-05-23 16:23:30","aguas formosas",MG,casa_conforto,76.90,15.34,92.24
+017b11be3048fdfb58e63edc5fc8f4b8,"2018-06-14 23:39:06",goiania,GO,informatica_acessorios,24.99,15.28,40.27
+017b1d6881222283afdc50baf3dcb0d5,"2018-03-06 22:33:02","general salgado",SP,moveis_decoracao,69.90,17.40,87.30
+017b84f6bee0e4287eb8a8c9f5df549e,"2018-02-14 00:50:56",cuite,PB,telefonia,29.99,34.15,64.14
+017c16deefc1868a33a5966485ea4721,"2017-11-18 20:23:35","porto alegre",RS,beleza_saude,234.90,16.39,251.29
+017c9c82265e832840e4209750680e94,"2018-03-05 18:13:17",macae,RJ,climatizacao,159.90,25.96,185.86
+017cf0b342401318dcaeb25478e13a6f,"2017-12-30 02:09:39","sao goncalo",RJ,ferramentas_jardim,49.90,17.60,67.50
+017dcb6892d4469a13dee34f241f8c4e,"2017-11-12 20:17:40","sao paulo",SP,cama_mesa_banho,24.90,9.09,33.99
+017dcb6892d4469a13dee34f241f8c4e,"2017-11-12 20:17:40","sao paulo",SP,cama_mesa_banho,24.90,9.09,33.99
+0180ebc47853bfc5997af28f5a7e8849,"2017-03-16 16:29:32","sao vicente",SP,alimentos,162.00,11.74,173.74
+0181409c6498f79e161dde79c2a7dc59,"2018-08-01 15:05:14","rio de janeiro",RJ,esporte_lazer,43.90,18.41,62.31
+01825d0debce07b6502f4aff38a00e69,"2018-07-11 10:46:20","coronel joao sa",BA,cama_mesa_banho,189.00,23.25,212.25
+0182f6cbb4fb10918a76485fc92d7c49,"2017-11-25 00:40:11","sao paulo",SP,moveis_decoracao,14.90,15.10,30.00
+01835ef41c5ac66dd9ec6084fa1d0533,"2017-05-11 21:36:10","campos dos goytacazes",RJ,perfumaria,56.99,15.15,72.14
+0184d4ddb259e1a4cfc2871888cf97b8,"2017-09-01 20:04:28",araraquara,SP,utilidades_domesticas,75.00,16.16,91.16
+01855f880aae9a984c7c33b26fcf2e02,"2017-10-19 15:08:48","sao paulo",SP,beleza_saude,39.49,8.27,47.76
+01855f880aae9a984c7c33b26fcf2e02,"2017-10-19 15:08:48","sao paulo",SP,beleza_saude,39.49,8.27,47.76
+018778568fad26695334c784563c08d4,"2017-10-15 13:21:57",niteroi,RJ,cool_stuff,44.90,15.11,60.01
+01882618ede11253381513166b49429e,"2018-06-24 10:53:21","antonio carlos",MG,eletrodomesticos,29.90,18.31,48.21
+0188777fe321843a18be24a6e9aa1e53,"2017-07-23 16:13:37","duque de caxias",RJ,cool_stuff,55.90,9.94,65.84
+0188ca1fe398161f0f310fec985ac155,"2018-06-28 10:56:25",boituva,SP,automotivo,66.00,43.40,109.40
+018bb1508d9156b81990407b91fb35a8,"2018-08-15 21:27:41",caieiras,SP,esporte_lazer,139.90,9.09,148.99
+018bb1508d9156b81990407b91fb35a8,"2018-08-15 21:27:41",caieiras,SP,esporte_lazer,139.90,29.07,168.97
+018cb6a10649393055c272ba2984e8bb,"2018-04-03 18:28:35","rio verde",GO,beleza_saude,56.80,18.28,75.08
+018fb228a3dd1a16349e73d2e41b239d,"2018-01-13 15:59:39","sao paulo",SP,informatica_acessorios,190.90,17.10,208.00
+01908071e35fdc75bc0d7764f153abc2,"2017-10-25 20:49:59","sao luis",MA,fashion_bolsas_e_acessorios,89.00,25.65,114.65
+0190e75feb05f78ccb1b56853ca4f6cb,"2017-11-24 20:14:55","carmo do cajuru",MG,perfumaria,129.90,38.46,168.36
+0191b6a5a70bcbc6cdd39427f216602e,"2018-08-22 09:40:25","sao goncalo",RJ,papelaria,139.90,27.96,167.86
+0191bbb5166d4b9a68df11797d5acfa9,"2017-08-10 12:17:35","sao leopoldo",RS,cool_stuff,132.90,20.17,153.07
+0191ee5deb2474bc1f4189fa709289b2,"2018-06-16 12:55:53",florianopolis,SC,automotivo,359.98,85.59,445.57
+0191ee5deb2474bc1f4189fa709289b2,"2018-06-16 12:55:53",florianopolis,SC,automotivo,359.98,85.59,445.57
+0193517cd10a54473b6fd8392b58313f,"2018-06-15 20:02:54","terra nova",PE,cool_stuff,209.99,57.94,267.93
+0193a99edc8c599aaa16f9b9e991efb8,"2018-07-29 07:27:26","presidente prudente",SP,livros_interesse_geral,154.90,15.39,170.29
+019440e41e276668d99d996d5d1a22c1,"2018-06-12 23:05:15",areias,SP,informatica_acessorios,44.00,12.97,56.97
+0194686a55eb0a869321fb107f4d114a,"2018-05-22 15:15:50",itabira,MG,informatica_acessorios,195.00,14.49,209.49
+01946da9e2db8bab61d79296c037ee1f,"2018-01-06 17:48:40","rio de janeiro",RJ,eletronicos,97.90,16.94,114.84
+019536ad39a0dea8bb75c00359a0386b,"2017-09-01 22:51:17","santa luzia",PB,moveis_decoracao,49.90,35.67,85.57
+019543c0de8386be97738b589ee695aa,"2018-05-27 17:10:25","santo andre",SP,construcao_ferramentas_construcao,579.99,16.96,596.95
+019636907d07b2433be000d9d6bed153,"2017-11-16 15:55:19","embu das artes",SP,cama_mesa_banho,59.99,12.76,72.75
+0197416059c0e56b5344bf2188066317,"2018-07-26 17:20:23",maracanau,CE,telefonia,399.90,21.71,421.61
+01978b8bae8292ffb4cee6abdf9b9089,"2017-12-08 11:29:00",brasilia,DF,perfumaria,42.90,15.10,58.00
+0197cb265e2c84b9f89dfd784095d2f6,"2017-12-21 20:55:24","campo grande",MS,moveis_decoracao,320.00,58.91,378.91
+019886de8f385a39b75bedbb726fd4ef,"2018-02-10 12:52:51","campo grande",MS,utilidades_domesticas,159.90,28.50,188.40
+01988bf5b8acbc4d6ced86e4d47fcb1a,"2018-01-02 22:04:57","porto alegre",RS,informatica_acessorios,133.90,29.34,163.24
+0198c71148c2e08c7c52b860f640fa4e,"2018-05-08 06:34:07","sao paulo",SP,esporte_lazer,148.00,15.13,163.13
+0198e0de42189b3941d46857a87fac91,"2017-11-04 12:33:53","sao bernardo do campo",SP,perfumaria,56.99,8.72,65.71
+0199115a1cbfc272c5bd53117772a64a,"2018-03-22 17:07:11","sao paulo",SP,beleza_saude,47.65,7.39,55.04
+0199edc5b01351df8e73a674aa473ee7,"2018-03-26 19:33:09",londrina,PR,informatica_acessorios,93.00,8.00,101.00
+019a242bea1553b3b7e12bc38cb57a23,"2017-10-29 09:06:44",canoas,RS,brinquedos,349.99,18.53,368.52
+019aaee09698daf81dcffe9d94a18b5c,"2017-08-10 14:04:58",campinas,SP,bebes,75.90,7.79,83.69
+019b02e139cfcd97f93366f7a38f5695,"2017-04-02 16:50:31",mococa,SP,malas_acessorios,109.90,24.05,133.95
+019b8e16e30c8b9ad9bf87e039a27765,"2017-07-25 20:10:18","sao paulo",SP,esporte_lazer,99.99,13.72,113.71
+019bdbaef5b5121c9b1811976aa510a5,"2018-05-08 11:08:03","campos novos",SC,moveis_decoracao,35.00,19.32,54.32
+019bdbaef5b5121c9b1811976aa510a5,"2018-05-08 11:08:03","campos novos",SC,moveis_decoracao,35.00,19.32,54.32
+019c4b64cf3d733807ef5bc8bcf6d123,"2017-10-16 14:05:06","belo horizonte",MG,relogios_presentes,249.99,18.00,267.99
+019ccfeea1ea9afbebdad57d65f2e36f,"2017-11-27 15:31:56","rio claro",RJ,fashion_underwear_e_moda_praia,152.00,15.81,167.81
+019d029f0b101343d44017d249b1f64f,"2018-06-11 21:55:43",jacobina,BA,cama_mesa_banho,79.90,27.51,107.41
+019d444bd00f1ccb4643de466f9a1525,"2018-03-26 21:51:15",fortaleza,CE,industria_comercio_e_negocios,138.00,29.23,167.23
+019d79b37e56c6d56d6323fed0c54d70,"2017-05-21 14:17:05","nova america",GO,informatica_acessorios,51.00,15.11,66.11
+019e03014ec20cc2e3b180cdcf90b4e8,"2017-04-04 11:26:31",itapaje,CE,cool_stuff,738.90,25.62,764.52
+019edbdfeb6923e55558362c2b84ec37,"2018-04-01 07:31:49",carapicuiba,SP,moveis_decoracao,69.90,8.88,78.78
+01a0013ddc7cd129e350e8671b56a263,"2017-03-23 19:47:34","pires do rio",GO,ferramentas_jardim,579.00,24.50,603.50
+01a0013ddc7cd129e350e8671b56a263,"2017-03-23 19:47:34","pires do rio",GO,ferramentas_jardim,579.00,24.50,603.50
+01a0013ddc7cd129e350e8671b56a263,"2017-03-23 19:47:34","pires do rio",GO,ferramentas_jardim,579.00,24.50,603.50
+01a1553cddb473cec004af5ce2192f1c,"2018-07-20 09:55:09",bodoco,PE,casa_construcao,79.90,38.83,118.73
+01a15ee6a1b9050e7678b72cb4c3b486,"2018-06-17 15:15:45","campina grande do sul",PR,utilidades_domesticas,139.99,58.11,198.10
+01a1969ee54e7016bcc0cfeb4fa8c634,"2018-04-12 20:32:09","dom pedrito",RS,moveis_escritorio,149.94,57.31,207.25
+01a26a995dcef1d58bdee5b8862c7a02,"2017-09-15 20:36:53",alcobaca,BA,telefonia,299.99,14.35,314.34
+01a3ee1c837fb57db23d898f0eb5111d,"2018-01-23 12:35:21",osasco,SP,relogios_presentes,168.80,8.44,177.24
+01a49649881d677e0c901ca0f6564382,"2018-05-16 10:57:19","belo horizonte",MG,automotivo,12.90,7.71,20.61
+01a4ec962d7589584c11650ca20d728b,"2017-05-19 17:40:26",guaiba,RS,fashion_roupa_masculina,199.90,13.69,213.59
+01a4ec962d7589584c11650ca20d728b,"2017-05-19 17:40:26",guaiba,RS,fashion_roupa_masculina,187.20,20.54,207.74
+01a6ad782455876aa89081449d49c452,"2018-01-18 10:07:52","santo angelo",RS,telefonia,34.99,15.10,50.09
+01a75ac3dd000b7628a684be97c29234,"2018-01-23 10:32:39",niteroi,RJ,utilidades_domesticas,42.90,15.10,58.00
+01a921eb5bf5df0c2990e62563ceca49,"2017-11-26 20:51:06",campinas,SP,moveis_decoracao,69.99,9.36,79.35
+01a921eb5bf5df0c2990e62563ceca49,"2017-11-26 20:51:06",campinas,SP,moveis_decoracao,69.99,9.36,79.35
+01a9d731c0f08f4f79c10b7679dcdebf,"2018-08-05 18:27:14","rio de janeiro",RJ,perfumaria,39.00,15.37,54.37
+01aa38b66d95377a4f276f78742aca15,"2018-03-01 13:16:25",londrina,PR,bebes,109.90,12.72,122.62
+01ac6cbac1cda667c97d35046b75668f,"2017-09-14 18:37:16","sao paulo",SP,informatica_acessorios,12.88,8.27,21.15
+01ad4f241a16bff724de081b558f0f4d,"2017-02-09 18:47:17",botucatu,SP,perfumaria,309.90,17.38,327.28
+01ae5e4c5d2549f7c05000a2f5856c28,"2017-11-05 15:01:09","rio de janeiro",RJ,alimentos_bebidas,39.00,16.60,55.60
+01ae629e578b0eb0935ea1ce19c409f1,"2018-07-19 07:43:33",canoas,RS,beleza_saude,84.99,18.70,103.69
+01af7745a283aeb0f0754495c4b51ac7,"2018-02-28 13:28:49",goiania,GO,agro_industria_e_comercio,465.00,34.69,499.69
+01b02139ac5f79a5de2c56284af7bb3e,"2018-04-24 18:27:38",mogi-guacu,SP,NULL,139.77,8.74,148.51
+01b06b4d63c340902dbe3d9f8b2fe821,"2018-06-08 11:42:51","varzea paulista",SP,automotivo,84.90,13.03,97.93
+01b06b4d63c340902dbe3d9f8b2fe821,"2018-06-08 11:42:51","varzea paulista",SP,automotivo,84.90,13.03,97.93
+01b15a896c5842077af2aaf4a9f94309,"2018-03-23 15:51:16","conselheiro lafaiete",MG,pet_shop,109.99,19.74,129.73
+01b1800f51715ab76f67caf732206437,"2018-07-18 19:05:46",natal,RN,industria_comercio_e_negocios,150.00,44.97,194.97
+01b1a7fdae9ad1837d6ab861705a1fa5,"2017-05-29 15:48:13",valinhos,SP,cama_mesa_banho,49.99,16.17,66.16
+01b1a7fdae9ad1837d6ab861705a1fa5,"2017-05-29 15:48:13",valinhos,SP,utilidades_domesticas,59.00,10.68,69.68
+01b241fa1421c8284e8c1029a503360f,"2017-11-29 23:32:52","abelardo luz",SC,ferramentas_jardim,59.00,17.66,76.66
+01b276e7af1d9e3ed34b431d39f45fa1,"2018-01-16 19:25:09","sao mateus do sul",PR,esporte_lazer,99.90,21.19,121.09
+01b2dd042de98a15b6a9a141bf71c344,"2018-03-11 17:17:41","assis chateaubriand",PR,utilidades_domesticas,79.90,15.41,95.31
+01b330808c5819a6a3cb79b72f0b8288,"2018-03-12 15:22:12","sao luis",MA,esporte_lazer,104.90,24.86,129.76
+01b37f50cf3098b3dd9d0450a188348c,"2018-06-26 16:59:10","belo horizonte",MG,utilidades_domesticas,68.90,18.28,87.18
+01b4a2ad3420c19a1c7c402513e7725c,"2018-01-09 08:52:54",divinopolis,MG,brinquedos,110.00,15.52,125.52
+01b4dfef1c8848e8c0431ce17f5f72ea,"2018-08-04 13:58:22",ipora,GO,esporte_lazer,25.89,22.98,48.87
+01b538a0b1a9eeecdfbc03223190e4bf,"2018-03-01 22:34:37","belo horizonte",MG,pet_shop,39.90,15.10,55.00
+01b6bbf0a9ac5d54dfebb11ddcd8fa8e,"2017-06-25 22:18:02","santo andre",SP,utilidades_domesticas,52.90,11.87,64.77
+01b6d15407d425529cbf0ec96258cb84,"2018-03-12 21:47:09",rancharia,SP,moveis_decoracao,29.99,12.79,42.78
+01b703d8365608f2b01ed9c076d0b3dc,"2018-01-05 17:14:30",cotia,SP,informatica_acessorios,46.55,12.69,59.24
+01b84214591ddd4edad9fa4a1f344f84,"2018-01-03 19:12:28","ribeirao preto",SP,instrumentos_musicais,629.90,21.66,651.56
+01b94d6940365deb1eedb643ba43114a,"2017-11-08 16:06:33","rio de janeiro",RJ,brinquedos,120.90,41.92,162.82
+01ba495d945c6a1c5b198bbad63e61c6,"2018-01-31 11:22:27","rio de janeiro",RJ,cama_mesa_banho,109.90,25.61,135.51
+01ba72e24cf883d74c5479c0a626c740,"2017-01-17 19:55:40","angra dos reis",RJ,esporte_lazer,44.60,14.52,59.12
+01ba82170ebb683c73793bb809bbf1b9,"2018-02-06 15:08:30",limeira,SP,moveis_escritorio,192.97,33.59,226.56
+01ba82170ebb683c73793bb809bbf1b9,"2018-02-06 15:08:30",limeira,SP,moveis_escritorio,192.97,33.59,226.56
+01ba82170ebb683c73793bb809bbf1b9,"2018-02-06 15:08:30",limeira,SP,moveis_escritorio,192.97,33.59,226.56
+01ba9a2e5dcc1568b55695106d677b0c,"2017-02-26 22:28:40","sao paulo",SP,moveis_decoracao,59.90,9.41,69.31
+01ba9a2e5dcc1568b55695106d677b0c,"2017-02-26 22:28:40","sao paulo",SP,moveis_decoracao,59.90,9.41,69.31
+01bae920aea13b891b50bc1543634a65,"2017-12-21 20:04:26","sao paulo",SP,bebidas,57.49,9.94,67.43
+01bb52d7a8dffb8bef5b79268487cd10,"2017-06-06 12:54:19","rio de janeiro",RJ,esporte_lazer,158.00,18.36,176.36
+01bb5b3cb7df4da98ea2214d083784c4,"2017-05-28 15:00:23",jaboticabal,SP,cama_mesa_banho,39.90,12.69,52.59
+01bbf0fb0773cef52b4d6501e83162f3,"2017-03-22 22:04:02",marica,RJ,automotivo,101.99,19.41,121.40
+01bbfee76e5e3f96f008c781c2c17bcf,"2018-03-21 11:13:07","sao paulo",SP,telefonia,25.00,11.15,36.15
+01bc343311e5b8090b64d6ab287a5cf0,"2018-02-22 14:30:12",canoas,RS,cama_mesa_banho,21.99,15.10,37.09
+01bc343311e5b8090b64d6ab287a5cf0,"2018-02-22 14:30:12",canoas,RS,cama_mesa_banho,21.99,15.10,37.09
+01bdc09119b132e176e5c8f2cf68b0ac,"2018-08-16 15:59:08",varginha,MG,beleza_saude,359.00,25.66,384.66
+01be2f7ca246adb9112cb75096af2ee0,"2018-02-12 17:47:45","rio de janeiro",RJ,NULL,157.77,14.85,172.62
+01be661b8196707ef60f062632d6d1bd,"2017-05-17 10:26:53","sao paulo",SP,cama_mesa_banho,89.90,12.13,102.03
+01be661b8196707ef60f062632d6d1bd,"2017-05-17 10:26:53","sao paulo",SP,cama_mesa_banho,89.90,12.13,102.03
+01be6ff226324644f283dfab69369848,"2018-03-08 12:02:38",caxias,MA,ferramentas_jardim,53.90,56.93,110.83
+01c0514b1f2a7375948323b959cc5682,"2017-07-25 20:38:52",caetite,BA,cama_mesa_banho,15.90,16.79,32.69
+01c139e11e826da7bf9782cf1ee904bf,"2017-03-05 19:25:45","cristais paulista",SP,beleza_saude,339.99,12.99,352.98
+01c156f67900e1f33d1234ce92cb18d9,"2018-08-03 17:40:27","arroio do meio",RS,telefonia,13.47,18.23,31.70
+01c1644529b18608f086d2ff0f3b8181,"2018-06-23 09:55:44",querencia,MT,livros_tecnicos,103.99,31.60,135.59
+01c18108db50c163daf7dfe461093fb7,"2017-06-22 17:53:59",guaratingueta,SP,bebes,109.90,18.02,127.92
+01c1f3c10d2641a10cfd97ffaac0b3f5,"2017-11-28 22:08:43",pojuca,BA,esporte_lazer,59.90,35.74,95.64
+01c22546c4f9914e232006df82d96e0f,"2017-09-09 16:45:33","porto alegre",RS,eletronicos,17.90,15.10,33.00
+01c26a0b2736899633cfd6a3c1749428,"2017-04-08 18:39:14",santos,SP,bebes,59.99,11.81,71.80
+01c2c8708930c4fb8ed278dfe7ec93c7,"2017-11-26 20:19:15","balneario camboriu",SC,informatica_acessorios,239.99,17.44,257.43
+01c2d2ffe8349c5eef0ab33e8ff1f41c,"2017-10-10 09:49:31","presidente dutra",BA,telefonia,70.90,16.94,87.84
+01c391e962558d0793e8dd8f6bad0999,"2018-02-26 11:19:59",londrina,PR,cama_mesa_banho,78.90,17.80,96.70
+01c4766d43d50d892132f7bb04d97300,"2018-03-22 23:11:17",itobi,SP,construcao_ferramentas_jardim,35.89,18.23,54.12
+01c4f4e08d9e8b7c5bd47e612285993f,"2017-11-24 00:31:33",cajamar,SP,ferramentas_jardim,49.00,13.41,62.41
+01c79ae32ef95b276907d99e83fe57e5,"2017-05-24 20:08:23","santana de parnaiba",SP,telefonia,16.90,7.78,24.68
+01c7b08f0c05952ce15edb928bb63d2d,"2018-04-02 16:59:53",medianeira,PR,livros_tecnicos,274.95,26.04,300.99
+01c886b4b865797097ab2d051ae30cfd,"2017-08-09 12:34:24","rio de janeiro",RJ,esporte_lazer,59.90,16.86,76.76
+01c95de6d0852189b4d6b6d32a3c8e0c,"2017-08-03 23:13:48",barueri,SP,telefonia,19.99,7.78,27.77
+01c998b70e420ec36563386a4b71c6bc,"2018-01-23 13:47:46","rio de janeiro",RJ,papelaria,89.00,17.87,106.87
+01cadf993df82ff0e318addbd022f0fe,"2017-10-15 19:48:23",pindamonhangaba,SP,climatizacao,398.00,29.11,427.11
+01cadf993df82ff0e318addbd022f0fe,"2017-10-15 19:48:23",pindamonhangaba,SP,climatizacao,398.00,29.11,427.11
+01cbdb2a8c075eaf248af643b3389f73,"2017-07-09 21:20:44",maceio,AL,malas_acessorios,106.90,38.30,145.20
+01cc355e35cf24d314afe6de16c38712,"2018-03-26 18:47:24",leme,SP,informatica_acessorios,24.89,22.06,46.95
+01cc71a8154340ae61126b5ee9b48fef,"2018-06-06 21:06:18",sorocaba,SP,cama_mesa_banho,44.90,8.64,53.54
+01ccc64a2b38fdb87c25cb1944934670,"2017-08-12 11:22:27",salvador,BA,telefonia,89.00,17.06,106.06
+01ccc64a2b38fdb87c25cb1944934670,"2017-08-12 11:22:27",salvador,BA,telefonia,89.00,17.06,106.06
+01cce1175ac3c4a450e3a0f856d02734,"2018-07-19 20:32:57","sao paulo",SP,ferramentas_jardim,60.00,25.24,85.24
+01cce1175ac3c4a450e3a0f856d02734,"2018-07-19 20:32:57","sao paulo",SP,papelaria,36.23,2.27,38.50
+01ccfbb0ddf88340b6eed3f1370bcf0c,"2018-08-21 20:20:09",brasilia,DF,papelaria,79.00,59.78,138.78
+01cec5c50d2d0e069a3227efba9f16f7,"2017-09-16 10:26:47","rio de janeiro",RJ,beleza_saude,73.00,15.26,88.26
+01cf88c5fb4298435526a5995720807a,"2018-02-06 09:47:52",catanduva,SP,cama_mesa_banho,109.90,12.72,122.62
+01d0aabab5da85da61bbd4d40882b82c,"2017-08-27 19:21:22",curitiba,PR,telefonia,18.90,14.10,33.00
+01d0cbd002be92b5a970cb8f233349c2,"2017-07-21 14:33:49",alagoinhas,BA,moveis_sala,329.90,46.39,376.29
+01d0f6cd01d79574621a56a1b9e21019,"2017-09-23 19:26:07","rio de janeiro",RJ,eletronicos,17.90,16.79,34.69
+01d13850e74efca9a86fe812940de070,"2018-04-12 11:38:28","sao paulo",SP,cama_mesa_banho,75.00,14.62,89.62
+01d1bb79f3dee77d8a6809aff0025590,"2018-08-15 23:28:39","rio de janeiro",RJ,cama_mesa_banho,219.90,27.84,247.74
+01d2fc3e47376926a97ae795036db093,"2018-06-27 21:20:18","sao paulo",SP,beleza_saude,34.00,13.54,47.54
+01d3d4cb8c553d507dfd26fbd8b41e95,"2017-10-29 14:52:54",monnerat,RJ,moveis_escritorio,114.94,34.16,149.10
+01d48ed99667ce49eaeaa7980a31b987,"2018-03-08 09:31:11",petropolis,RJ,eletronicos,13.65,18.23,31.88
+01d5897e2c8a23b37ec65e0e72fbe956,"2018-04-06 11:45:09",uberaba,MG,eletronicos,52.00,15.21,67.21
+01d601c4d70f016f1e32ee8e82d6d4c9,"2017-05-13 01:16:42","campo grande",MS,moveis_decoracao,229.90,43.98,273.88
+01d72d42aaedb3736840132071d51100,"2018-03-20 12:44:02",ipora,GO,NULL,147.20,18.91,166.11
+01d80471e02a3ba49c8e1d0abc2c1a64,"2017-05-03 19:35:37","porto alegre",RS,informatica_acessorios,75.00,16.23,91.23
+01d815029787ce30f6f64900ee93ba37,"2018-01-26 09:09:13",andradina,SP,utilidades_domesticas,48.90,12.69,61.59
+01d907b3e209269e120a365fc2b97524,"2017-08-09 16:21:06","ferraz de vasconcelos",SP,cama_mesa_banho,151.99,17.77,169.76
+01d90c5856f7551e108f2a0864ff6e54,"2018-06-28 17:37:37","vargem grande paulista",SP,beleza_saude,69.90,14.88,84.78
+01d95eed9163a292a6788ddac08bcf31,"2017-11-08 09:54:42","balneario camboriu",SC,cama_mesa_banho,28.90,16.11,45.01
+01d96f415da1ffc3807bc85852dea189,"2018-04-10 20:59:36","sao paulo",SP,esporte_lazer,149.90,23.63,173.53
+01d9a9aa7feccdaf99f7ea832bfa7301,"2018-08-21 21:53:58","porto alegre",RS,moveis_decoracao,79.90,9.07,88.97
+01da413c142606bf28e461e3a732f653,"2017-08-24 11:20:58","sao paulo",SP,informatica_acessorios,92.65,12.99,105.64
+01da413c142606bf28e461e3a732f653,"2017-08-24 11:20:58","sao paulo",SP,informatica_acessorios,92.65,12.99,105.64
+01da5549f136167573c8a302f008557a,"2018-04-08 17:01:55",caconde,SP,relogios_presentes,150.00,20.02,170.02
+01db310c16db46c62c3d4e0857990f32,"2017-02-13 16:22:39",alagoinhas,BA,moveis_escritorio,119.99,21.29,141.28
+01dbd2da9b685e6d444416f7825d0931,"2017-10-04 22:21:13","porto alegre",RS,fashion_bolsas_e_acessorios,33.60,15.10,48.70
+01dcbb39823b4cda39ddcc6679fb00ac,"2017-05-29 20:01:57",vitoria,ES,moveis_decoracao,39.90,17.60,57.50
+01dcbb39823b4cda39ddcc6679fb00ac,"2017-05-29 20:01:57",vitoria,ES,moveis_decoracao,39.90,17.60,57.50
+01dd288e8605af239a3a35e550e89235,"2017-07-26 07:51:14","sao paulo",SP,informatica_acessorios,169.99,16.63,186.62
+01dd7b32b57e2e5633984f61e456b046,"2018-04-05 12:21:51","sao paulo",SP,sinalizacao_e_seguranca,16.00,7.87,23.87
+01dd912bf415bd6f499af600aebdb866,"2018-02-09 23:35:00",limeira,SP,moveis_decoracao,118.90,12.04,130.94
+01dfa7b5bb8dcd546273e480c27043bc,"2018-04-27 10:01:33","coronel martins",SC,perfumaria,51.40,14.59,65.99
+01e0386aae6c6385feedb58bd4aae5c7,"2017-11-24 21:35:46","belo horizonte",MG,beleza_saude,184.99,16.05,201.04
+01e1617e546dc1fd372e089ab515ae34,"2017-09-17 19:15:28",goiania,GO,utilidades_domesticas,76.10,20.02,96.12
+01e4121d4b2dcfb2ba6b8f367652aee8,"2017-10-30 10:41:13",petropolis,RJ,beleza_saude,98.00,12.69,110.69
+01e4eeac4002b2e57b7ada6bc3a3c38f,"2017-08-01 18:44:07","sao paulo",SP,moveis_decoracao,49.90,11.85,61.75
+01e4eeac4002b2e57b7ada6bc3a3c38f,"2017-08-01 18:44:07","sao paulo",SP,moveis_decoracao,49.90,11.85,61.75
+01e515b157491fa28d3b56e7ef342573,"2018-04-26 07:27:33",pindamonhangaba,SP,relogios_presentes,55.00,12.83,67.83
+01e51b7c3025655646143d09b911e1d7,"2018-01-14 09:41:25","sao goncalo",RJ,utilidades_domesticas,19.00,14.10,33.10
+01e662008f03009eb9b97f9333fcd6b4,"2018-06-30 10:04:41",pindamonhangaba,SP,utilidades_domesticas,24.98,12.84,37.82
+01e6f40a293da5a9dc11e49695c7541d,"2017-05-29 12:58:03",passos,MG,telefonia,48.99,15.10,64.09
+01e7138289b75d9624b04dfe12379c1d,"2018-02-01 19:59:02","campo magro",PR,eletronicos,19.90,12.48,32.38
+01e7138289b75d9624b04dfe12379c1d,"2018-02-01 19:59:02","campo magro",PR,eletronicos,19.90,12.48,32.38
+01e71f17355fc56620b0d3678f796c42,"2018-04-18 22:19:28","pedra preta",MT,cama_mesa_banho,138.00,25.78,163.78
+01e7cf79ff6fdb0a65634f714c67dd24,"2018-02-15 14:58:55",lins,SP,NULL,27.30,11.85,39.15
+01e84dcdea7f8180214c9cf9f058f0dc,"2017-10-31 11:10:46","montes claros",MG,esporte_lazer,45.90,15.10,61.00
+01e9b3d727e46edf036b0bd549c38bb4,"2018-01-20 21:14:48","laranjeiras do sul",PR,esporte_lazer,99.90,16.46,116.36
+01e9feecd7fba975c1869a8fbbb38b65,"2017-03-28 20:44:07","santo andre",SP,consoles_games,285.90,17.21,303.11
+01ea9d9ce4b86204f82b79184897371c,"2017-03-23 17:38:28","conselheiro lafaiete",MG,ferramentas_jardim,46.30,18.63,64.93
+01eaa000fe5c9f80f535c3d0cad25a47,"2018-08-15 15:29:13",andradas,MG,papelaria,135.90,16.02,151.92
+01eb154e5aa06eaf50851577302a04a5,"2018-03-22 11:42:20","sao jose dos campos",SP,bebes,55.00,8.64,63.64
+01ebb9ed879d6fa1da4857ed617972ab,"2017-04-27 18:48:44",botucatu,SP,eletrodomesticos,32.90,10.96,43.86
+01ec6affa239058ac384542eb9f6920c,"2017-12-12 22:18:58","ferraz de vasconcelos",SP,moveis_escritorio,114.60,18.52,133.12
+01ed8d522a969ceeb6ba285a161bf4c9,"2018-05-13 17:58:56",pirassununga,SP,market_place,47.90,19.32,67.22
+01efe0209a92b2f21f6e0edee4bd4eb6,"2018-06-24 19:18:27","volta grande",MG,relogios_presentes,78.00,18.65,96.65
+01f04ef1bf8714247c5286afd8579353,"2017-10-30 12:58:25","varzea paulista",SP,utilidades_domesticas,165.00,68.13,233.13
+01f11912a2c502cc940f607b1f6b2ab0,"2018-02-05 18:40:32",japuiba,RJ,ferramentas_jardim,120.00,45.30,165.30
+01f216b447564f9ea791b521db577ccb,"2017-01-24 18:44:53",jandira,SP,perfumaria,59.90,14.59,74.49
+01f3ed0a20c6db39216985812a092bea,"2018-08-18 22:34:41",brasilia,DF,construcao_ferramentas_seguranca,99.00,15.79,114.79
+01f48b2a27229e667db384b5b9d5dfa4,"2018-05-16 22:32:50","sao paulo",SP,papelaria,59.90,8.29,68.19
+01f5bb59c4e3a373ee5cade4e69ae92f,"2018-03-19 11:53:52",jundiai,SP,malas_acessorios,41.95,14.43,56.38
+01f65c9e501f46d2a15af4d2b28e6081,"2018-07-09 18:58:25","sao paulo",SP,beleza_saude,199.90,20.59,220.49
+01f66e58769f84129811d43eefd187fb,"2018-07-09 21:18:01","sao paulo",SP,esporte_lazer,79.80,7.82,87.62
+01f67ca8027e959060afd840aa06f465,"2018-04-30 16:19:48",fortaleza,CE,beleza_saude,330.00,14.70,344.70
+01f74145603bef2ef33949099b48ad28,"2017-12-27 17:27:05","foz do iguacu",PR,cama_mesa_banho,69.90,17.74,87.64
+01f74d38c7379a28cc0ac3d90e80c7ea,"2018-01-31 23:12:05","ipora do oeste",SC,esporte_lazer,29.90,15.10,45.00
+01f78824e3a8e474a36d8dfc2a2c35f4,"2017-09-19 10:17:22",erechim,RS,artes,48.65,17.60,66.25
+01f7d29898cf7c5fcb583a2a29508202,"2017-12-11 01:09:44","sao paulo",SP,cama_mesa_banho,39.90,11.73,51.63
+01f80c40f143af17e50622fe26ca76c4,"2018-05-20 14:26:45","rio grande da serra",SP,utilidades_domesticas,113.89,23.38,137.27
+01f99c97a2034ffb373556e8fdb5c7cf,"2018-05-08 10:50:38","sao paulo",SP,esporte_lazer,195.00,23.91,218.91
+01f9f30f42a15cb09e70666d0df18856,"2018-01-15 09:31:14",brasilia,DF,cama_mesa_banho,49.95,16.11,66.06
+01fa35042136b75da24ce2a391b30eb9,"2018-01-08 15:45:38","rio de janeiro",RJ,beleza_saude,29.90,15.10,45.00
+01fac9bdfa271bcaf57218f971649ab7,"2017-09-21 12:39:45",cacaulandia,RO,moveis_decoracao,72.90,35.83,108.73
+01fba151a6fa8315ff6dc6f29fe2f2d4,"2017-07-10 14:06:20","sao paulo",SP,moveis_decoracao,38.50,19.88,58.38
+01fe473278bb7522f081c21ee8e4cbd4,"2018-05-20 15:39:38",bauru,SP,esporte_lazer,106.00,13.18,119.18
+02014f2495eef0e869616829d481d743,"2018-08-22 10:53:16",uberaba,MG,beleza_saude,1240.00,102.63,1342.63
+020347f6d056bb4209b3ee4711d25f1a,"2018-07-24 16:36:59","caldeirao grande",BA,informatica_acessorios,105.00,23.89,128.89
+02036bc298ab3c1efc98b116f420d646,"2018-08-23 06:32:15",curitiba,PR,beleza_saude,24.99,17.98,42.97
+0203892ed7a2b76401830f4b82a5a34c,"2017-07-08 20:26:08",santos,SP,esporte_lazer,39.90,8.72,48.62
+0204196a1fd266bdc00356eb791b4516,"2017-11-26 18:43:10","belo horizonte",MG,ferramentas_jardim,49.00,17.64,66.64
+0204196a1fd266bdc00356eb791b4516,"2017-11-26 18:43:10","belo horizonte",MG,ferramentas_jardim,49.00,17.64,66.64
+020500486b7211f5ef873ba8ffd58cd0,"2018-08-13 21:29:51",contagem,MG,automotivo,39.99,18.38,58.37
+020550d9cdfb7110d07fd1a1f8937c6e,"2017-09-02 17:47:17","silveira carvalho",MG,informatica_acessorios,28.90,13.37,42.27
+02058d1c3b825765a4ec45968b8a1c97,"2017-05-22 22:10:22",uberlandia,MG,esporte_lazer,1799.00,27.34,1826.34
+0205c3dd6f4d8e348ee72fffd114fec4,"2017-07-24 21:41:24",fortaleza,CE,perfumaria,56.99,17.68,74.67
+0207f5a2635f4e2d29acd00fc01a36ba,"2018-03-05 10:25:28","sao paulo",SP,fashion_underwear_e_moda_praia,59.90,11.92,71.82
+0209ef2fa3cce5eb798c98f5b6142849,"2018-02-24 22:44:28","sao paulo",SP,telefonia,12.67,7.78,20.45
+020a1591ace758e4c97d7843e1a03a88,"2018-08-13 06:52:04","sao paulo",SP,telefonia,18.90,7.39,26.29
+020aec76c43508e4214579c52c1133f4,"2018-06-25 22:45:30","sao paulo",SP,ferramentas_jardim,27.90,19.39,47.29
+020bc32fbdded2a43147c70a5eb3ec21,"2017-07-14 22:03:05","caxias do sul",RS,ferramentas_jardim,98.80,17.94,116.74
+020c01e41104519842f8a15605af646c,"2017-02-08 13:10:22",cruzeiro,SP,pet_shop,29.99,21.82,51.81
+020c2cd20d09193b79c51797a82aaa3e,"2017-11-28 14:19:00","belo horizonte",MG,utilidades_domesticas,72.60,17.76,90.36
+020d1063c6e7cb975472aedbfe0e25ea,"2018-01-05 00:16:05","sao vicente",SP,moveis_escritorio,139.94,17.71,157.65
+020d90b47730f065a03723587c20a57f,"2018-04-27 11:14:54",santos,SP,relogios_presentes,284.80,9.18,293.98
+020e6f6dee3bdcf543b857eb97373956,"2018-05-05 10:39:11","sao paulo",SP,beleza_saude,199.00,14.30,213.30
+020f04b3da1d597b9a00b825762299ba,"2018-07-05 16:07:58","ribeirao preto",SP,brinquedos,125.00,18.98,143.98
+020f64bdb28111d057f49277da918771,"2018-06-09 09:33:47",jundiai,SP,utilidades_domesticas,32.00,8.88,40.88
+020f8f4df303ae8aa39b806b766d2681,"2017-12-27 09:58:49",brasilia,DF,NULL,149.00,14.79,163.79
+0210336762a2618a562576d1266efefe,"2018-04-16 18:07:08","duque de caxias",RJ,beleza_saude,59.99,16.39,76.38
+0210f3225937e9d7702e0c3fff098b98,"2017-11-25 04:31:42","sao paulo",SP,fashion_bolsas_e_acessorios,13.30,8.11,21.41
+02119fc90b970a6b0f5f554659843ab4,"2017-06-28 12:47:50","sao paulo",SP,esporte_lazer,84.90,27.44,112.34
+0212767fce39149bfc2e12d54be96f65,"2017-06-11 23:09:07",londrina,PR,musica,329.00,15.32,344.32
+021288ce4f15c031270df5259df1b551,"2017-12-05 00:29:03",canoas,RS,malas_acessorios,83.90,28.99,112.89
+021363783b521e9813dd62bbcb77d1dd,"2018-02-23 11:52:46",salvador,BA,beleza_saude,559.99,19.36,579.35
+021397df4601b61a8bd063be9b5c54a0,"2017-11-16 17:53:31","santo andre",SP,informatica_acessorios,109.00,8.35,117.35
+021397df4601b61a8bd063be9b5c54a0,"2017-11-16 17:53:31","santo andre",SP,informatica_acessorios,109.00,8.35,117.35
+021397df4601b61a8bd063be9b5c54a0,"2017-11-16 17:53:31","santo andre",SP,informatica_acessorios,109.00,8.35,117.35
+0213da24bc9b884c4792ae4c54eb0bf3,"2017-11-24 11:21:11","rio de janeiro",RJ,automotivo,25.00,14.10,39.10
+02145cbff48d443165378d41c0e49e48,"2017-12-22 15:43:22",serra,ES,moveis_decoracao,38.40,19.84,58.24
+02145cbff48d443165378d41c0e49e48,"2017-12-22 15:43:22",serra,ES,moveis_decoracao,38.40,19.84,58.24
+0214781b6f9215eb09fb1b78de35b07e,"2018-08-12 00:34:21","sao paulo",SP,construcao_ferramentas_construcao,109.90,8.93,118.83
+021645306ea1563079aaec6e96f20d38,"2017-04-01 21:57:17","rio de janeiro",RJ,moveis_escritorio,129.96,29.10,159.06
+0216b8a71f44f126ac083fa5d639fe47,"2018-08-19 00:17:45",sorocaba,SP,instrumentos_musicais,59.90,17.63,77.53
+0216ea85f929ce4795f933573c6bb055,"2018-06-08 20:27:32",caraguatatuba,SP,casa_conforto,76.90,14.63,91.53
+0217ad862ae7391cc3964c07ce3d6ea1,"2017-11-29 14:43:25",paranavai,PR,cama_mesa_banho,99.90,17.95,117.85
+0218bc1c672e0e92f10a6633ca1cc461,"2018-03-07 22:36:15",fortaleza,CE,cama_mesa_banho,133.00,22.99,155.99
+0218bc1c672e0e92f10a6633ca1cc461,"2018-03-07 22:36:15",fortaleza,CE,cama_mesa_banho,133.00,22.99,155.99
+0218c7a4fb8d5b1bd22c82b783b8359c,"2017-10-13 12:58:35","sao paulo",SP,brinquedos,34.90,15.11,50.01
+02190241f7190a1f3c7e0df95a749c6a,"2016-10-07 10:52:22","rio de janeiro",RJ,brinquedos,249.99,10.74,260.73
+02190241f7190a1f3c7e0df95a749c6a,"2016-10-07 10:52:22","rio de janeiro",RJ,brinquedos,249.99,10.74,260.73
+021d0261c214591da7db51193c9aeb29,"2017-09-20 05:02:16","sao bernardo do campo",SP,automotivo,179.49,9.45,188.94
+021d08e4057e5b6414c8d2f69f4f72a0,"2016-10-07 17:37:49","ouro preto",MG,automotivo,51.50,14.53,66.03
+021d35119e0e191a4fa47715d479b6f8,"2018-03-02 13:20:21","sao paulo",SP,relogios_presentes,84.99,12.09,97.08
+021dac6e3120485db6a77474aa21b979,"2017-11-24 22:46:09",curitiba,PR,brinquedos,479.00,55.36,534.36
+021f21b778ea0a81da47ebe141b1b29c,"2017-10-26 16:31:16","lencois paulista",SP,moveis_decoracao,38.40,12.69,51.09
+021f21b778ea0a81da47ebe141b1b29c,"2017-10-26 16:31:16","lencois paulista",SP,moveis_decoracao,38.40,12.69,51.09
+021f21b778ea0a81da47ebe141b1b29c,"2017-10-26 16:31:16","lencois paulista",SP,moveis_decoracao,38.40,12.69,51.09
+021f26893462ec6a677baba7f06ce4c1,"2017-07-07 15:24:27",diadema,SP,cama_mesa_banho,49.95,11.85,61.80
+0220b52f0b019739726d80c64bd4bf08,"2017-12-20 08:36:49","itapejara d'oeste",PR,telefonia,24.99,15.10,40.09
+02218eb2a33847087a46d34397835b2a,"2017-06-17 15:27:18","paulo afonso",BA,informatica_acessorios,31.90,16.79,48.69
+0221d784b11a24077b3531e860b73434,"2017-12-14 09:40:40",fortaleza,CE,utilidades_domesticas,32.00,17.63,49.63
+0222b443ebbd702540abbaf4f5ff7edf,"2018-07-19 21:42:21",maceio,AL,moveis_decoracao,70.00,27.26,97.26
+0224d4ce99f4262f9554d248dfad743c,"2018-03-17 19:25:07","taboao da serra",SP,beleza_saude,59.99,8.88,68.87
+022790f69760d0a1c025cd3acdf13927,"2017-10-08 20:24:03","sao paulo",SP,pet_shop,22.90,14.10,37.00
+0227da6a9a5c5d03b593cc9c2bce3463,"2018-04-11 16:30:28",jundiai,SP,cool_stuff,49.90,11.62,61.52
+0229b2e398fde4545d32b5bb232973ad,"2018-03-21 15:11:48",buerarema,BA,telefonia,989.00,28.63,1017.63
+0229bc966620f05d9d8fc29c704aa6ff,"2018-07-21 19:10:05",poa,SP,construcao_ferramentas_construcao,45.97,13.90,59.87
+0229e66693fbbd736e5022221fc8148b,"2018-08-18 21:10:16",piumhi,MG,beleza_saude,40.75,22.23,62.98
+022aa0edf94712a82983961b98e4a9a1,"2018-06-25 17:25:43",cotia,SP,cama_mesa_banho,99.90,12.19,112.09
+022b1f3510a95b396431fec95f5de236,"2018-03-07 11:34:34","belo horizonte",MG,esporte_lazer,99.90,13.82,113.72
+022ba76c6e0c4336514521a8cd4b8fbb,"2018-06-17 22:36:20",lagarto,SE,informatica_acessorios,67.99,52.83,120.82
+022c0ddf029d7d3ba3d83bd524805629,"2018-02-06 11:21:33","sao jose do rio preto",SP,cama_mesa_banho,92.00,13.66,105.66
+022cb45264ced2571bbbd8e231838100,"2018-06-03 00:21:24","sao caetano do sul",SP,construcao_ferramentas_iluminacao,45.00,7.39,52.39
+022d47e6dd2e127493b8f51c8408078c,"2018-01-13 17:33:23","sao caetano do sul",SP,papelaria,99.00,13.71,112.71
+022d4b171a04520ca2113a48b6b61380,"2018-06-01 11:54:07","sao carlos",SP,automotivo,57.20,12.84,70.04
+022e34b10acb0f74f51f03b3bf8d996d,"2018-01-11 16:15:43",itabira,MG,beleza_saude,89.99,16.39,106.38
+022e89c60857b5c81788e7e09d04b3ef,"2018-06-06 14:59:11","cachoeira paulista",SP,livros_interesse_geral,29.90,13.71,43.61
+022f80b8a6f58b11018082b505f15c38,"2018-08-22 14:40:48","rio de janeiro",RJ,ferramentas_jardim,24.90,18.27,43.17
+0231382a78f19752dabca6a86b618152,"2017-03-09 21:17:43","sao paulo",SP,beleza_saude,76.49,9.53,86.02
+0231a1f06afc507072e11f93fa6e736b,"2018-05-08 12:44:54",salvador,BA,eletronicos,103.90,14.33,118.23
+0231f6b89e5798ff6c0dfb1e18a94da9,"2018-08-04 12:35:23","sao bernardo do campo",SP,beleza_saude,550.00,98.77,648.77
+0232512713ff84ce6ae5c96971894149,"2018-03-25 11:20:56","embu das artes",SP,moveis_escritorio,149.99,21.09,171.08
+02332b54c758506809fd87d9c2748086,"2017-11-06 12:48:43",teresina,PI,beleza_saude,32.99,21.15,54.14
+02333096645cf1743050acd043b76e69,"2018-08-09 16:22:59","andre da rocha",RS,moveis_decoracao,119.00,27.13,146.13
+02342201aaaf713fa9f51c6d44444424,"2018-01-29 12:39:16","sales oliveira",SP,esporte_lazer,35.90,11.85,47.75
+02346f2f5b8930a992461a607bf6bf62,"2018-03-20 16:06:52",pindorama,SP,utilidades_domesticas,89.00,17.53,106.53
+02346fd715e28d8e4fdb6893cd121f71,"2017-11-08 21:08:02",registro,SP,cool_stuff,146.99,16.66,163.65
+02355020fd0a40a0d56df9f6ff060413,"2018-02-28 16:07:09",itabuna,BA,moveis_decoracao,50.00,19.59,69.59
+02358a9949662b292e80635305dea78b,"2017-05-15 16:59:19",triunfo,PE,telefonia,59.00,25.69,84.69
+023669233121f0fb7899e5be2b22885f,"2018-04-16 13:14:09","sao paulo",SP,pet_shop,109.99,23.25,133.24
+023669233121f0fb7899e5be2b22885f,"2018-04-16 13:14:09","sao paulo",SP,pet_shop,38.90,16.56,55.46
+023669233121f0fb7899e5be2b22885f,"2018-04-16 13:14:09","sao paulo",SP,pet_shop,109.90,19.76,129.66
+0236711b7bfcba7479639be980c21128,"2017-06-14 16:19:07","cabo frio",RJ,moveis_escritorio,259.99,66.63,326.62
+023a60303ff8d9e08b99e7474f7416ce,"2017-06-12 21:16:00",curitiba,PR,moveis_decoracao,59.00,16.17,75.17
+023aa4b0585594124bc50e55e0e11a5f,"2018-04-01 23:03:34","sao paulo",SP,utilidades_domesticas,69.00,13.84,82.84
+023ae47e11483bdb8aa35fa4662aee1c,"2017-04-10 12:41:33",niteroi,RJ,NULL,89.99,22.10,112.09
+023af4b88d12c9f3f56bcb55da0450c5,"2017-12-09 17:31:45",resende,RJ,papelaria,79.00,32.49,111.49
+023af4b88d12c9f3f56bcb55da0450c5,"2017-12-09 17:31:45",resende,RJ,papelaria,99.00,3.25,102.25
+023b3575b6649cf01cb239c0e9603262,"2017-12-28 01:15:31","sao paulo",SP,cama_mesa_banho,149.90,21.54,171.44
+023b49300b34f2b9961857266df731dc,"2017-09-21 09:58:40","campo grande",MS,esporte_lazer,139.90,22.85,162.75
+023dced8c25f743c5fdcf14edabac7a8,"2018-03-25 23:03:22","sao paulo",SP,eletronicos,12.25,7.39,19.64
+023dec08929b8cafa8028da5e6b527b6,"2018-03-17 14:49:12","sao paulo",SP,perfumaria,46.90,7.39,54.29
+023e55afed85f9778758fba7752a9215,"2018-03-23 11:37:37",caraguatatuba,SP,informatica_acessorios,99.00,14.05,113.05
+023efd060c082063e299dc77891ea1b7,"2017-11-14 12:43:54","nova iguacu",RJ,esporte_lazer,48.90,7.94,56.84
+023faf5fac58639f7cf53cb7dd219859,"2018-01-14 20:18:38",curitiba,PR,esporte_lazer,69.49,16.25,85.74
+0240111ef6f94ee97599bd002acec1cd,"2018-06-24 18:26:15",itapolis,SP,malas_acessorios,149.00,74.99,223.99
+0240c9d87266e4cabc3bacdcdc6e77e4,"2018-06-12 08:40:31","sao paulo",SP,ferramentas_jardim,129.00,34.98,163.98
+0241b276e1e2b1d6873473c44240b426,"2018-02-21 09:38:26","rio de janeiro",RJ,informatica_acessorios,84.00,17.03,101.03
+024319cfbf2156b9b8a0a50c3aef45b7,"2018-06-08 19:59:34","rio de janeiro",RJ,relogios_presentes,169.99,19.07,189.06
+02440f65dc09737b491463739c347446,"2018-02-26 09:57:21",osasco,SP,perfumaria,119.90,15.59,135.49
+02447024ad7cd72fab1af9b28bebb901,"2018-04-11 22:43:32","sao paulo",SP,papelaria,73.90,11.62,85.52
+024554aeb0da84476f1c31a711e0990c,"2018-04-18 14:22:18",cuiaba,MT,cama_mesa_banho,17.90,17.06,34.96
+024554aeb0da84476f1c31a711e0990c,"2018-04-18 14:22:18",cuiaba,MT,cama_mesa_banho,17.90,17.06,34.96
+0245631f7bd55dbee7c6b441629bba94,"2017-10-05 18:26:36","rio de janeiro",RJ,cama_mesa_banho,279.90,30.84,310.74
+0245631f7bd55dbee7c6b441629bba94,"2017-10-05 18:26:36","rio de janeiro",RJ,cama_mesa_banho,329.90,33.82,363.72
+0245631f7bd55dbee7c6b441629bba94,"2017-10-05 18:26:36","rio de janeiro",RJ,cama_mesa_banho,119.90,13.13,133.03
+0245631f7bd55dbee7c6b441629bba94,"2017-10-05 18:26:36","rio de janeiro",RJ,cama_mesa_banho,119.90,12.33,132.23
+02457250c331120c9dea3bf840316d54,"2017-07-12 18:12:38",barbacena,MG,brinquedos,349.99,18.76,368.75
+0245af1fbe1f70f5ac7c1793c78f12cb,"2018-01-16 15:14:13","belo horizonte",MG,relogios_presentes,110.00,20.01,130.01
+024602a52e3c89ca5f963affcd2bedad,"2018-07-06 20:07:20",cianorte,PR,automotivo,27.90,18.30,46.20
+0246b043b8ae041912cc7651ceb1ba2f,"2017-10-26 10:54:50","belo horizonte",MG,cama_mesa_banho,45.90,15.11,61.01
+0247aa98317f60908e99f44e7a2a4896,"2017-12-08 11:32:44","volta redonda",RJ,ferramentas_jardim,89.99,45.09,135.08
+0248cb6c91b223b74dc554e1d2c2a59d,"2018-04-25 17:50:13",itatim,BA,informatica_acessorios,149.90,23.98,173.88
+024a19cc498cc1a9efcf675d1ca465c3,"2018-04-03 16:35:22",serra,ES,automotivo,177.65,25.37,203.02
+024a74550cdbd36c0fe3955fc9e2bcf0,"2018-08-09 08:10:23","sao paulo",SP,telefonia,27.99,7.46,35.45
+024ab991361d48e491b7dad2f172b43f,"2018-05-17 17:25:10",teresina,PI,moveis_escritorio,79.98,34.04,114.02
+024b3b6b53b99a1eb8b9b34515106765,"2018-01-23 21:33:51","ribeirao preto",SP,cama_mesa_banho,349.90,21.33,371.23
+024bee763e8abbf0cd46fa7f440c41ea,"2017-08-06 22:47:20",guarulhos,SP,beleza_saude,29.99,14.10,44.09
+024bee763e8abbf0cd46fa7f440c41ea,"2017-08-06 22:47:20",guarulhos,SP,beleza_saude,29.99,14.10,44.09
+024d4903890a56c2e98df63a32206bd9,"2017-11-04 09:51:58","belo horizonte",MG,cama_mesa_banho,59.99,16.18,76.17
+024d4ef645f204e4f95cb2a0d9cc61f9,"2017-10-29 09:07:09","juiz de fora",MG,cama_mesa_banho,56.99,16.16,73.15
+024d4ef645f204e4f95cb2a0d9cc61f9,"2017-10-29 09:07:09","juiz de fora",MG,cama_mesa_banho,56.99,16.16,73.15
+024d56279184e5cb942d9abf28fc14e6,"2017-05-21 17:56:38",sabara,MG,informatica_acessorios,89.00,8.21,97.21
+024f8681c73783017f7cd5d5b061be3a,"2017-09-12 13:10:18","sao caetano do sul",SP,relogios_presentes,49.00,7.78,56.78
+02504308041b6ad0a112b2b7159439ed,"2018-03-09 10:11:51",fortaleza,CE,moveis_escritorio,146.94,52.85,199.79
+02504308041b6ad0a112b2b7159439ed,"2018-03-09 10:11:51",fortaleza,CE,moveis_escritorio,146.94,52.85,199.79
+0250c3964e5ca77ecac2db28d78aa89f,"2018-06-30 13:48:24","rio de janeiro",RJ,consoles_games,36.20,18.35,54.55
+02521a906b13fc8ff9314bf88adc31ed,"2018-07-16 10:46:13",guarulhos,SP,relogios_presentes,509.00,12.31,521.31
+0252299d97791cd5879873cba920d1f7,"2017-10-20 12:37:34",cariacica,ES,beleza_saude,89.99,17.07,107.06
+025321e4e9674e090b7bc101f9c5ab5a,"2017-06-20 21:56:51",santos,SP,moveis_decoracao,59.90,50.92,110.82

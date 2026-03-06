@@ -1,0 +1,1 @@
+SELECT COUNT(*) FROM olist_master_final;
